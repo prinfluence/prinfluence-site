@@ -84,7 +84,7 @@ td .mono{font-family:var(--mono);font-size:14.5px;color:var(--purple);margin-rig
 .dl{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:28px;padding:24px 26px;border-radius:20px;background:var(--soft);border:1px solid var(--line)}
 .dl b{display:block;font-size:18px}
 .dl span{color:var(--ink2);font-size:15px}
-.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:start;margin-top:28px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr);max-width:720px;gap:clamp(24px,4vw,48px);align-items:start;margin-top:28px}
 .photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .photo::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:3px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
@@ -103,6 +103,7 @@ footer a{color:var(--faint)}
 @media(max-width:960px){.nav-links a:not(.btn){display:none}}
 @media(max-width:900px){.head .wrap,.layout,.contact{grid-template-columns:1fr}.toc{display:none}.photo{max-width:380px}}
 @media(max-width:560px){.ledger > div{grid-template-columns:1fr;gap:4px}tbody th{width:auto;display:block;padding-bottom:4px;border-bottom:0}tbody td{display:block;padding-top:0}.logo small{display:none}.rows div{grid-template-columns:1fr;gap:2px}.ref div{flex-direction:column;gap:2px}.ref dd{text-align:left}}
+
 @media(max-width:480px){.nav-links .btn{padding:9px 13px;font-size:12.5px;letter-spacing:0}html,body{overflow-x:hidden}}
 </style>
 </head>
@@ -176,13 +177,12 @@ footer a{color:var(--faint)}
 <section class="blk" id="capability" data-screen-label="Details / Capability statement">
 <div class="blk-n">05 · Capability statement</div>
 <h2>The one-page <em class="g">PDF.</em></h2>
-<div class="dl"><div><b>Prinfluence Capability Statement</b><span>Core competencies, experience, company data, NAICS codes and contact.</span></div><a class="btn btn-grad" href="Prinfluence-Capability-Statement.pdf" download="Prinfluence Capability Statement.pdf" target="_blank" rel="noopener">Download PDF <span>↓</span></a></div>
+<div class="dl"><div><b>Prinfluence Capability Statement</b><span>Core competencies, experience, company data, NAICS codes and contact.</span></div><a class="btn btn-grad" href="capability-statement.html" target="_blank" rel="noopener">Receive Capability Statement <span>→</span></a></div>
 </section>
 <section class="blk" id="contact" data-screen-label="Details / Contact">
 <div class="blk-n">06 · Contact</div>
 <h2>Let's talk about your <em class="g">training or outreach needs.</em></h2>
 <div class="contact">
-<div class="photo"><img src="prin-gov.jpg" alt="Prin Nwoye, Founder and Principal Consultant of Prinfluence" /></div>
 <div class="who">
 <h3>Prin Nwoye</h3>
 <div class="role">Founder and Principal Consultant, Prinfluence</div>
@@ -191,7 +191,7 @@ footer a{color:var(--faint)}
 <div><dt>Email</dt><dd><a href="mailto:prin.nwoye@gmail.com">prin.nwoye@gmail.com</a></dd></div>
 <div><dt>Book a call</dt><dd><a class="js-book" href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank" rel="noopener">Zoom · 15 minutes</a></dd></div>
 <div><dt>Location</dt><dd>Towson, Maryland</dd></div>
-<div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/nwoye" target="_blank" rel="noopener">linkedin.com/in/nwoye</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nwoye/" target="_blank" rel="noopener">linkedin.com/in/nwoye</a></dd></div>
 </dl>
 <div class="ctas"><a class="btn btn-grad js-book" href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank" rel="noopener">Book a 15-minute call <span>→</span></a><a class="btn btn-line" href="tel:+12404447147">Call 240-444-7147</a></div>
 </div>
