@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>The Prinfluence Blog</title>
+  <link>https://www.prinfluence.com/blog</link>
+  <atom:link href="https://www.prinfluence.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Straight answers for beginner UGC creators from Prin Nwoye, founder of Prinfluence.</description>
+  <language>en-us</language>
+  <lastBuildDate>Sun, 29 Nov 2026 23:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Portfolio Ready but No UGC Deals? Why Brands Ignore Your Applications (and What to Fix)</title>
+    <link>https://www.prinfluence.com/blog/portfolio-ready-no-ugc-deals</link>
+    <guid>https://www.prinfluence.com/blog/portfolio-ready-no-ugc-deals</guid>
+    <pubDate>Sun, 29 Nov 2026 23:00:00 GMT</pubDate>
+    <description>Brands skip most UGC applications in seconds. Here's what they screen for, why yours gets passed over, and the fixes that get a yes.</description>
+  </item>
+</channel>
+</rss>
