@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,52 +40,67 @@
 }
 </script>
 <style>
-:root { --paper:#F6F3EE; --panel:#FFFFFF; --ink:#1C1620; --ink-soft:rgba(28,22,32,0.62); --ink-faint:rgba(28,22,32,0.38); --line:rgba(28,22,32,0.12); --rose:#CE4E84; --gold:#C5A062; --font-display:"Fraunces",Georgia,serif; --font-sans:"DM Sans",sans-serif; }
+:root{--bg:#0A0612;--ink:#F7F0F6;--soft:rgba(247,240,246,.72);--faint:rgba(247,240,246,.45);--line:rgba(255,255,255,.09);--rose:#CE4E84;--pink:#F5ADCE;--grad:linear-gradient(100deg,#E9C977 0%,#D7A964 20%,#E29ABF 52%,#A99AEC 74%,#7EB8FF 100%);--pill:linear-gradient(115deg,#F5ADCE 0%,#C8A0F0 38%,#7EB8FF 68%,#F5ADCE 100%);--display:"Fraunces",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-.wrap{max-width:860px;margin:0 auto;padding:26px 24px 90px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}
-.brand{font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--ink);text-decoration:none}
-.back{font-size:14px;color:var(--ink-soft);text-decoration:none}
-.back:hover{color:var(--rose)}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:12px}
-h1{font-family:var(--font-display);font-weight:500;font-size:clamp(36px,6vw,52px);line-height:1.1;margin-bottom:14px}
-.intro{color:var(--ink-soft);font-size:18px;max-width:600px;margin-bottom:56px}
-.post{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:30px 30px 28px;text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s}
-.post:hover{transform:translateY(-2px);border-color:var(--rose)}
-.post .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:10px}
-.post h2{font-family:var(--font-display);font-weight:500;font-size:clamp(24px,3.4vw,30px);line-height:1.2;margin-bottom:12px}
-.post p{color:var(--ink-soft);margin-bottom:16px}
-.post .meta{font-size:14px;color:var(--ink-faint)}
-.post .read{color:var(--rose);font-weight:500}
-.posts{display:grid;gap:22px}
-footer{margin-top:70px;font-size:14px;color:var(--ink-faint)}
-footer a{color:var(--ink-soft);text-decoration:none;margin-right:16px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;background-image:radial-gradient(60% 45% at 8% 0%,rgba(206,78,132,.24),transparent 60%),radial-gradient(50% 40% at 95% 6%,rgba(126,184,255,.15),transparent 60%),radial-gradient(60% 45% at 50% 0%,rgba(200,160,240,.10),transparent 70%);background-repeat:no-repeat}
+.top{max-width:1180px;margin:0 auto;padding:30px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brandmark{font-family:var(--display);font-size:23px;font-weight:600;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brandmark .it{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top nav{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+.top nav a{color:var(--soft);text-decoration:none;font-size:15px}
+.top nav a:hover{color:var(--ink)}
+.top nav a.cta{background:var(--pill);color:#150C1E;font-weight:700;padding:10px 20px;border-radius:100px}
+.wrap{max-width:900px;margin:0 auto;padding:40px 24px 90px}
+.hero{text-align:center;margin-bottom:60px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:18px}
+h1{font-family:var(--display);font-weight:540;font-size:clamp(40px,7vw,62px);line-height:1.05;letter-spacing:-.03em;margin-bottom:18px}
+h1 em{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+.intro{color:var(--soft);font-size:17px;max-width:560px;margin:0 auto}
+.posts{display:grid;gap:24px}
+.post{display:block;text-decoration:none;color:var(--ink);border-radius:28px;padding:36px 34px;background:radial-gradient(90% 80% at 12% 8%,rgba(226,116,160,.30),transparent 60%),radial-gradient(80% 80% at 92% 20%,rgba(126,184,255,.22),transparent 60%),radial-gradient(70% 90% at 62% 112%,rgba(200,160,240,.28),transparent 62%),linear-gradient(155deg,#140C24 0%,#0C0816 70%);box-shadow:inset 0 0 0 1px var(--line);transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px rgba(245,173,206,.45)}
+.post .tag{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);margin-bottom:16px}
+.post .tag:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pink);margin-right:10px;vertical-align:middle}
+.post h2{font-family:var(--display);font-weight:540;font-size:clamp(26px,3.8vw,34px);line-height:1.15;letter-spacing:-.02em;margin-bottom:14px}
+.post p{color:var(--soft);margin-bottom:24px;max-width:640px}
+.post .row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.post .meta{font-size:14px;color:var(--faint)}
+.post .read{background:var(--pill);color:#150C1E;font-weight:700;padding:13px 24px;border-radius:100px;font-size:15px}
+footer{margin-top:80px;padding-top:30px;border-top:1px solid var(--line);font-size:14px;text-align:center}
+footer a{color:var(--soft);text-decoration:none;margin:0 10px}
+@media(max-width:600px){.top{flex-wrap:nowrap;padding:22px 20px}.top nav{flex-wrap:nowrap}.top nav a:not(.cta):not([href="/home"]){display:none}.top nav{gap:16px}.top nav a{font-size:14px}.top nav a.cta{padding:8px 16px}.post{padding:28px 24px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="/home">Prinfluence</a>
-    <a class="back" href="/resources">← Resources</a>
-  </header>
-
-  <div class="eyebrow">The Blog</div>
-  <h1>Everything I've written</h1>
-  <p class="intro">Straight answers for beginner UGC creators: how to pitch brands, what to charge, and how to land your first paid deal without a big following.</p>
+<header class="top">
+  <a class="brandmark" href="/home" aria-label="Prinfluence home">Prin<span class="it">fluence</span></a>
+  <nav aria-label="Main">
+    <a href="/home">Home</a>
+    <a href="/brands">For Brands</a>
+    <a href="/about">About</a>
+    <a href="/resources">Resources</a>
+    <a class="cta" href="/deal-worthy-free-class.html">Free class</a>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow">The Prinfluence Blog</div>
+    <h1>Everything I've <em>written.</em></h1>
+    <p class="intro">Straight answers for beginner UGC creators: how to pitch brands, what to charge, and how to land your first paid deal without a big following.</p>
+  </div>
 
   <section class="posts" aria-label="Articles">
     <a class="post" href="/blog/portfolio-ready-no-ugc-deals">
       <div class="tag">UGC for Beginners</div>
       <h2>Portfolio Ready but No UGC Deals? Why Brands Ignore Your Applications (and What to Fix)</h2>
       <p>Brands skip most UGC applications in seconds. Here's what they screen for, why yours gets passed over, and the fixes that get a yes.</p>
-      <div class="meta"><time datetime="2026-11-29">November 29, 2026</time> · 8 min read · <span class="read">Read the article →</span></div>
+      <div class="row"><span class="meta"><time datetime="2026-11-29">November 29, 2026</time> · 8 min read</span><span class="read">Read the article →</span></div>
     </a>
   </section>
 
   <footer>
     <a href="/home">Home</a><a href="/creators">For Creators</a><a href="/brands">For Brands</a><a href="/about">About</a><a href="/deal-worthy-free-class.html">Free class</a>
   </footer>
-</div>
+</main>
 </body>
 </html>

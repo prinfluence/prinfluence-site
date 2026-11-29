@@ -32,7 +32,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -108,67 +108,81 @@
 </script>
 
 <style>
-:root { --paper:#F6F3EE; --panel:#FFFFFF; --ink:#1C1620; --ink-soft:rgba(28,22,32,0.62); --ink-faint:rgba(28,22,32,0.38); --line:rgba(28,22,32,0.12); --rose:#CE4E84; --gold:#C5A062; --font-display:"Fraunces",Georgia,serif; --font-sans:"DM Sans",sans-serif; }
+:root{--bg:#0A0612;--ink:#F7F0F6;--soft:rgba(247,240,246,.72);--faint:rgba(247,240,246,.45);--line:rgba(255,255,255,.09);--rose:#CE4E84;--pink:#F5ADCE;--lav:#C8A0F0;--blue:#7EB8FF;--gold:#E9C977;--card:linear-gradient(155deg,#140C24 0%,#0C0816 70%);--grad:linear-gradient(100deg,#E9C977 0%,#D7A964 20%,#E29ABF 52%,#A99AEC 74%,#7EB8FF 100%);--pill:linear-gradient(115deg,#F5ADCE 0%,#C8A0F0 38%,#7EB8FF 68%,#F5ADCE 100%);--display:"Fraunces",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
-a{color:var(--rose)}
-.top{max-width:1120px;margin:0 auto;padding:26px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.brand{font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--ink);text-decoration:none}
-.top nav{display:flex;gap:22px;flex-wrap:wrap}
-.top nav a{color:var(--ink-soft);text-decoration:none;font-size:14px}
-.top nav a:hover{color:var(--rose)}
-.top nav a.cta{color:var(--rose);font-weight:500}
-.wrap{max-width:740px;margin:0 auto;padding:24px 24px 80px}
-.crumbs{font-size:13px;color:var(--ink-faint);margin-bottom:22px}
-.crumbs a{color:var(--ink-soft);text-decoration:none}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:14px}
-h1{font-family:var(--font-display);font-weight:500;font-size:clamp(34px,5.4vw,52px);line-height:1.1;letter-spacing:-.01em;margin-bottom:22px}
-.meta{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink-soft);padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:30px}
-.meta img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:top}
-.answer{background:var(--panel);border-left:3px solid var(--rose);border-radius:4px;padding:22px 24px;margin-bottom:30px;font-size:19px}
-.answer strong{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin-bottom:6px}
-.toc{border:1px solid var(--line);border-radius:6px;padding:20px 24px;margin-bottom:36px;font-size:16px}
-.toc p{font-weight:700;margin-bottom:8px}
-.toc ol{padding-left:20px}
-.toc a{color:var(--ink);text-decoration:none}
-.toc a:hover{color:var(--rose)}
-article p{margin-bottom:20px}
-article h2{font-family:var(--font-display);font-weight:500;font-size:clamp(26px,3.6vw,34px);line-height:1.2;margin:48px 0 16px;scroll-margin-top:20px}
-article ol,article ul{padding-left:24px;margin-bottom:22px}
-article li{margin-bottom:10px}
-.tbl{overflow-x:auto;margin:8px 0 26px}
-table{width:100%;border-collapse:collapse;background:var(--panel);font-size:15.5px;line-height:1.5}
-th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:700;background:#efe9e1}
-.note{font-size:14px;color:var(--ink-faint);font-style:italic;margin-top:-14px}
-.cta-box{background:var(--ink);color:var(--paper);border-radius:8px;padding:32px 30px;margin:40px 0}
-.cta-box .k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-.cta-box h3{font-family:var(--font-display);font-weight:500;font-size:28px;line-height:1.2;margin-bottom:10px}
-.cta-box p{color:rgba(246,243,238,.8);margin-bottom:20px;font-size:17px}
-.btn{display:inline-block;background:var(--rose);color:#fff;text-decoration:none;font-weight:500;padding:14px 26px;border-radius:999px;font-size:16px}
-.btn:hover{opacity:.92}
-.faq h3{font-family:var(--font-sans);font-size:18px;font-weight:700;margin:24px 0 6px}
-.author{display:flex;gap:20px;align-items:flex-start;background:var(--panel);border-radius:8px;padding:26px;margin-top:50px}
-.author img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0}
-.author h4{font-family:var(--font-display);font-weight:500;font-size:22px;margin-bottom:4px}
-.author p{font-size:15.5px;color:var(--ink-soft);margin-bottom:10px;line-height:1.6}
-.author .links a{font-size:14px;margin-right:14px;text-decoration:none}
-.more{margin-top:50px;padding-top:30px;border-top:1px solid var(--line)}
-.more h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:14px}
-.more a{display:block;font-family:var(--font-display);font-size:20px;color:var(--ink);text-decoration:none;margin-bottom:10px}
-.more a:hover{color:var(--rose)}
-footer{border-top:1px solid var(--line);padding:30px 24px;text-align:center;font-size:14px;color:var(--ink-faint)}
-footer a{color:var(--ink-soft);text-decoration:none;margin:0 10px}
-@media(max-width:600px){body{font-size:17px}.top nav{gap:14px}.top nav a{font-size:13px}.author{flex-direction:column}.cta-box{padding:26px 22px}}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased;background-image:radial-gradient(60% 40% at 8% 0%,rgba(206,78,132,.22),transparent 60%),radial-gradient(50% 35% at 95% 4%,rgba(126,184,255,.14),transparent 60%),radial-gradient(60% 40% at 50% 0%,rgba(200,160,240,.10),transparent 70%);background-repeat:no-repeat}
+a{color:var(--pink)}
+.top{max-width:1180px;margin:0 auto;padding:30px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brandmark{font-family:var(--display);font-size:23px;font-weight:600;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brandmark .it{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top nav{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+.top nav a{color:var(--soft);text-decoration:none;font-size:15px}
+.top nav a:hover{color:var(--ink)}
+.top nav a.cta{background:var(--pill);color:#150C1E;font-weight:700;padding:10px 20px;border-radius:100px}
+.wrap{max-width:760px;margin:0 auto;padding:30px 24px 90px}
+.crumbs{font-size:13px;color:var(--faint);margin-bottom:24px}
+.crumbs a{color:var(--soft);text-decoration:none}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:16px}
+h1{font-family:var(--display);font-weight:540;font-size:clamp(36px,5.6vw,56px);line-height:1.08;letter-spacing:-.03em;margin-bottom:24px}
+h1 em,h2 em{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.meta{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--soft);padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.meta img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:top;box-shadow:0 0 0 2px rgba(245,173,206,.5)}
+.answer{background:var(--card);box-shadow:inset 0 0 0 1px var(--line);border-radius:22px;padding:26px 28px;margin-bottom:30px;font-size:19px;position:relative;overflow:hidden}
+.answer:before{content:"";position:absolute;inset:0;background:radial-gradient(80% 90% at 0% 0%,rgba(226,116,160,.22),transparent 60%);pointer-events:none}
+.answer strong{display:block;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);margin-bottom:8px;position:relative}
+.answer span{position:relative}
+.toc{box-shadow:inset 0 0 0 1px var(--line);border-radius:22px;padding:22px 28px;margin-bottom:40px;font-size:16px;background:rgba(255,255,255,.02)}
+.toc p{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+.toc ol{padding-left:20px;color:var(--faint)}
+.toc a{color:var(--soft);text-decoration:none}
+.toc a:hover{color:var(--pink)}
+article p{margin-bottom:22px;color:rgba(247,240,246,.86)}
+article strong{color:var(--ink)}
+article h2{font-family:var(--display);font-weight:540;font-size:clamp(27px,3.8vw,36px);line-height:1.18;letter-spacing:-.02em;margin:56px 0 18px;scroll-margin-top:20px}
+article ol,article ul{padding-left:24px;margin-bottom:24px;color:rgba(247,240,246,.86)}
+article li{margin-bottom:12px}
+article li::marker{color:var(--rose)}
+.tbl{overflow-x:auto;margin:8px 0 28px;border-radius:18px;box-shadow:inset 0 0 0 1px var(--line)}
+table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.55;background:rgba(255,255,255,.025)}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;color:rgba(247,240,246,.86)}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);background:rgba(206,78,132,.10)}
+.note{font-size:14px;color:var(--faint);font-style:italic;margin-top:-14px}
+.cta-box{background:radial-gradient(90% 80% at 12% 8%,rgba(226,116,160,.34),transparent 60%),radial-gradient(80% 80% at 92% 20%,rgba(126,184,255,.26),transparent 60%),radial-gradient(70% 90% at 62% 112%,rgba(200,160,240,.32),transparent 62%),linear-gradient(155deg,#140C24 0%,#0C0816 70%);box-shadow:inset 0 0 0 1px var(--line);border-radius:28px;padding:36px 34px;margin:46px 0}
+.cta-box .k{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--pink);margin-bottom:12px}
+.cta-box .k:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pink);margin-right:10px;vertical-align:middle}
+.cta-box h3{font-family:var(--display);font-weight:540;font-size:clamp(26px,3.6vw,32px);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+.cta-box p{color:var(--soft);margin-bottom:22px;font-size:17px}
+.btn{display:inline-block;background:var(--pill);color:#150C1E;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:100px;font-size:16px}
+.btn:hover{filter:brightness(1.06)}
+.faq h3{font-family:var(--sans);font-size:18px;font-weight:700;margin:26px 0 6px;color:var(--ink)}
+.author{display:flex;gap:22px;align-items:flex-start;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);border-radius:28px;padding:30px;margin-top:56px}
+.author img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0;box-shadow:0 0 0 2px rgba(245,173,206,.5)}
+.author .k{font-family:var(--mono);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-bottom:6px}
+.author h4{font-family:var(--display);font-weight:540;font-size:24px;margin-bottom:6px}
+.author p{font-size:15.5px;color:var(--soft);margin-bottom:12px;line-height:1.6}
+.author .links a{font-size:14px;margin-right:16px;text-decoration:none;color:var(--pink)}
+.more{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.more h4{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);font-weight:500;margin-bottom:16px}
+.more a{display:block;font-family:var(--display);font-size:21px;color:var(--ink);text-decoration:none;margin-bottom:12px}
+.more a:hover{color:var(--pink)}
+footer{border-top:1px solid var(--line);padding:34px 24px;text-align:center;font-size:14px;color:var(--faint)}
+footer a{color:var(--soft);text-decoration:none;margin:0 10px}
+.mini-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:6px 0 34px;padding:14px 14px 14px 24px;border-radius:100px;text-decoration:none;background:rgba(10,6,18,.6);border:1px solid transparent;background-image:linear-gradient(#120A1E,#120A1E),linear-gradient(100deg,#E9C977,#E29ABF,#A99AEC,#7EB8FF);background-origin:border-box;background-clip:padding-box,border-box}
+.mini-cta .mc-text{color:var(--ink);font-weight:500;font-size:16px}
+.mini-cta .mc-k{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-right:12px}
+.mini-cta .mc-btn{background:var(--ink);color:#150C1E;font-weight:700;font-size:15px;padding:11px 22px;border-radius:100px;white-space:nowrap}
+.mini-cta:hover .mc-btn{background:var(--pink)}
+@media(max-width:600px){.top{flex-wrap:nowrap;padding:22px 20px}.top nav{flex-wrap:nowrap}.top nav a:not(.cta):not([href="/home"]){display:none}body{font-size:17px}.top nav{gap:16px}.top nav a{font-size:14px}.top nav a.cta{padding:8px 16px}.author{flex-direction:column}.cta-box{padding:28px 24px}.mini-cta{padding:12px 12px 12px 18px}.mini-cta .mc-k{display:block;margin-bottom:2px}.mini-cta .mc-text{font-size:15px}}
 </style>
 </head>
 <body>
 
 <header class="top">
-  <a class="brand" href="/home">Prinfluence</a>
+  <a class="brandmark" href="/home" aria-label="Prinfluence home">Prin<span class="it">fluence</span></a>
   <nav aria-label="Main">
-    <a href="/creators">For Creators</a>
+    <a href="/home">Home</a>
     <a href="/brands">For Brands</a>
     <a href="/blog">Blog</a>
     <a href="/about">About</a>
@@ -179,7 +193,7 @@ footer a{color:var(--ink-soft);text-decoration:none;margin:0 10px}
 <main class="wrap">
   <div class="crumbs"><a href="/home">Home</a> / <a href="/blog">Blog</a> / UGC for Beginners</div>
   <div class="eyebrow">UGC for Beginners</div>
-  <h1>Portfolio Ready but No UGC Deals? Why Brands Ignore Your Applications (and What to Fix)</h1>
+  <h1>Portfolio Ready but No UGC Deals? Why Brands Ignore Your Applications <em>(and What to Fix)</em></h1>
   <div class="meta">
     <img src="/assets/about-prin.png" alt="Prin Nwoye" width="40" height="40">
     <span>By <a href="/about">Prin Nwoye</a>, founder of Prinfluence · Last updated <time datetime="2026-11-29">November 29, 2026</time> · 8 min read</span>
@@ -188,7 +202,7 @@ footer a{color:var(--ink-soft);text-decoration:none;margin:0 10px}
   <article>
     <div class="answer">
       <strong>The short answer</strong>
-      If your portfolio is done and brands still are not answering, your portfolio is probably fine. What is failing is the first few seconds of how it reaches them: a first line that could go to any brand, a link with five videos when they wanted one, and no rate. All three are fixable this week, and none of them need more followers.
+      <span>If your portfolio is done and brands still are not answering, your portfolio is probably fine. What is failing is the first few seconds of how it reaches them: a first line that could go to any brand, a link with five videos when they wanted one, and no rate. All three are fixable this week, and none of them need more followers.</span>
     </div>
 
     <nav class="toc" aria-label="In this article">
@@ -217,6 +231,11 @@ footer a{color:var(--ink-soft);text-decoration:none;margin:0 10px}
       <li><strong>They looked you up and found nothing intentional.</strong> One brand-side recruiter who hired more than 100 UGC creators said they checked a creator's profile before reading the pitch. A clear bio, your face and three pinned videos are enough.</li>
       <li><strong>You stopped after one message.</strong> Most replies come from the follow-up. One email and done reads as one email and done.</li>
     </ol>
+
+    <a class="mini-cta" href="/deal-worthy-free-class.html">
+      <span class="mc-text"><span class="mc-k">Free class</span>Fix all 7 in 10 minutes.</span>
+      <span class="mc-btn">Watch free →</span>
+    </a>
 
     <h2 id="what-brands-look-at">What do brands actually look at first?</h2>
     <p>Brand screeners and hiring managers on Reddit keep naming the same three things:</p>
@@ -290,13 +309,14 @@ footer a{color:var(--ink-soft);text-decoration:none;margin:0 10px}
       <h3>Get the free class and 3 templates</h3>
       <p>The Rate Floor Worksheet, the 25 Brands sheet (with ad library links), and the Cold Pitch Framework with swipe examples. When you are ready for the full system, Deal Worthy is my starter kit: 11 modules, the rate calculator, pitch templates and the 5-Day Strategy.</p>
       <a class="btn" href="/deal-worthy-free-class.html">Get the free class</a>
-      <p style="margin:16px 0 0;font-size:15px"><a href="/dealworthy-landing.html" style="color:var(--gold)">See Deal Worthy</a></p>
+      <p style="margin:16px 0 0;font-size:15px"><a href="/dealworthy-landing.html" style="color:var(--gold);text-decoration:none">See Deal Worthy</a></p>
     </aside>
   </article>
 
   <div class="author">
     <img src="/assets/about-prin.png" alt="Prin Nwoye, founder of Prinfluence" width="84" height="84" loading="lazy">
     <div>
+      <div class="k">Written by</div>
       <h4>Prin Nwoye</h4>
       <p>Founder of Prinfluence. Before building Prinfluence, Prin spent years in enterprise sales, writing to people who never asked to hear from her. She now teaches beginner UGC creators to pitch brands the same way, and makes UGC for tech, travel and lifestyle brands.</p>
       <div class="links">
