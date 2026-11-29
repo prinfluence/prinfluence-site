@@ -84,6 +84,8 @@
   .blog-featured .bf-img { position: relative; align-self: stretch; min-height: 320px; }
   .blog-featured image-slot { width: 100%; height: 100%; transition: transform .6s cubic-bezier(.2,.7,.3,1); }
   .blog-featured:hover image-slot { transform: scale(1.04); }
+  .blog-featured .bf-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block; transition: transform .6s cubic-bezier(.2,.7,.3,1); }
+  .blog-featured:hover .bf-photo { transform: scale(1.04); }
   .bf-flag { position: absolute; top: 16px; left: 16px; z-index: 2; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #150C1E; background: var(--holo); padding: 7px 14px; border-radius: 100px; font-weight: 600; }
   .blog-featured .bf-body { padding: clamp(28px, 3vw, 48px) clamp(28px, 3vw, 48px) clamp(28px, 3vw, 48px) 0; }
   .blog-featured .bf-meta { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--creator-pink); display: flex; gap: 14px; flex-wrap: wrap; }
@@ -206,20 +208,19 @@
           <h2 class="sec-title">Latest from the blog</h2>
           <p class="sec-desc">Deep dives on using AI to optimize content — fresh tactics for brands and creators.</p>
         </div>
-        <a class="btn btn-ghost reveal d1 js-soon" href="#" style="border-color:rgba(255,255,255,0.2);color:#fff;">All posts <span class="arr">→</span></a>
+        <a class="btn btn-ghost reveal d1" href="/blog" style="border-color:rgba(255,255,255,0.2);color:#fff;">All posts <span class="arr">→</span></a>
       </div>
 
       <!-- Featured: latest post -->
-      <a class="blog-featured reveal" href="#">
+      <a class="blog-featured reveal" href="/blog/portfolio-ready-no-ugc-deals">
         <div class="bf-img">
-          <span class="bf-flag">✦ Coming soon</span>
-          <image-slot id="r-blog-featured" shape="rect" placeholder="Latest post cover"></image-slot>
-          <span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New posts dropping soon</span></span>
+          <span class="bf-flag">✦ New</span>
+          <img class="bf-photo" src="/assets/blog/penthouse-city-view-card.webp" alt="Bright penthouse bedroom with floor-to-ceiling windows and a city view" loading="lazy" />
         </div>
         <div class="bf-body">
-          <div class="bf-meta"><span>AI &amp; Content</span><span>8 min read</span><span>May 2026</span></div>
-          <h3>The AI Content Workflow I'd Build From Scratch in 2026</h3>
-          <p>If I started today with zero audience and zero clients, this is the exact AI system I'd set up first — the tools, the prompts, and the order I'd build them in.</p>
+          <div class="bf-meta"><span>UGC for Beginners</span><span>8 min read</span><span>Nov 2026</span></div>
+          <h3>Portfolio Ready but No UGC Deals? Why Brands Ignore Your Applications (and What to Fix)</h3>
+          <p>Brands skip most UGC applications in seconds. Here's what they screen for, why yours gets passed over, and the fixes that get a yes.</p>
           <span class="bf-link">Read the post <span class="arr">→</span></span>
         </div>
       </a>
