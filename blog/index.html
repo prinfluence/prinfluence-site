@@ -51,7 +51,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17p
 .top nav a:hover{color:var(--ink)}
 .top nav a.cta{background:var(--pill);color:#150C1E;font-weight:700;padding:10px 20px;border-radius:100px}
 .wrap{max-width:900px;margin:0 auto;padding:40px 24px 90px}
-.hero{text-align:center;margin-bottom:60px}
+.hero{text-align:center;margin-bottom:80px}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:18px}
 h1{font-family:var(--display);font-weight:540;font-size:clamp(40px,7vw,62px);line-height:1.05;letter-spacing:-.03em;margin-bottom:18px}
 h1 em{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
@@ -68,6 +68,33 @@ h1 em{font-style:italic;font-weight:500;background:var(--grad);-webkit-backgroun
 .post .read{background:var(--pill);color:#150C1E;font-weight:700;padding:13px 24px;border-radius:100px;font-size:15px}
 footer{margin-top:80px;padding-top:30px;border-top:1px solid var(--line);font-size:14px;text-align:center}
 footer a{color:var(--soft);text-decoration:none;margin:0 10px}
+.signup{position:relative;overflow:hidden;text-align:center;border-radius:28px;padding:44px 30px 36px;margin:56px 0;background:radial-gradient(60% 80% at 15% 0%,rgba(226,116,160,.30),transparent 60%),radial-gradient(60% 80% at 90% 10%,rgba(126,184,255,.22),transparent 60%),radial-gradient(70% 90% at 55% 115%,rgba(200,160,240,.28),transparent 62%),linear-gradient(155deg,#140C24 0%,#0C0816 70%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.signup .su-k{font-family:var(--mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--pink,#F5ADCE)}
+.signup h3{font-family:var(--display);font-weight:540;font-size:clamp(26px,3.6vw,34px);line-height:1.15;letter-spacing:-.02em;margin:12px auto 10px;max-width:16em}
+.signup h3 em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#E9C977 0%,#D7A964 20%,#E29ABF 52%,#A99AEC 74%,#7EB8FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.signup .su-sub{color:rgba(247,240,246,.72);font-size:16px;max-width:30em;margin:0 auto 18px}
+.signup .gift{display:inline-flex;align-items:center;gap:10px;font-size:16px;font-weight:600;color:#F7F0F6;padding:10px 20px;border-radius:100px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.05);margin-bottom:16px}
+.signup .gift small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:#0F3B24;background:linear-gradient(115deg,#D8F7E4 0%,#A8EBC4 50%,#7FDCA8 100%);padding:3px 9px;border-radius:100px;font-weight:600}
+.signup .email-row{display:flex;gap:10px;max-width:520px;margin:0 auto;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);border-radius:100px;padding:7px 7px 7px 22px}
+.signup .email-row input{flex:1;background:none;border:none;outline:none;color:#F7F0F6;font-family:var(--sans);font-size:16px;min-width:0}
+.signup .email-row input::placeholder{color:rgba(247,240,246,.44)}
+.signup .email-row button{border:0;cursor:pointer;font-family:var(--sans);font-weight:700;font-size:15px;color:#150C1E;padding:13px 24px;border-radius:100px;background:linear-gradient(115deg,#F5ADCE 0%,#C8A0F0 38%,#7EB8FF 68%,#F5ADCE 100%)}
+.signup .email-done{display:none;align-items:center;justify-content:center;gap:10px;max-width:520px;margin:0 auto;padding:16px;border-radius:100px;border:1px solid rgba(168,230,193,.4);background:rgba(168,230,193,.1);color:#A8E6C1;font-weight:600}
+.signup .email-micro{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:rgba(247,240,246,.44);margin-top:14px}
+@media(max-width:520px){.signup .email-row{flex-direction:column;border-radius:22px;padding:14px}.signup{padding:36px 20px 30px}}
+.hero h1{font-size:clamp(40px,6.4vw,80px);line-height:.98;letter-spacing:-.03em;max-width:12em;margin-left:auto;margin-right:auto}
+.intro .spark{color:#5FD38D;margin-right:8px}
+.hero-cap{max-width:600px;margin:22px auto 0}
+.hero-cap .gift{display:inline-flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:#F7F0F6;padding:12px 22px;border-radius:100px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.05);margin-bottom:16px}
+.hero-cap .gift small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:#0F3B24;background:linear-gradient(115deg,#D8F7E4 0%,#A8EBC4 50%,#7FDCA8 100%);padding:3px 9px;border-radius:100px;font-weight:600}
+.hero-cap .email-row{display:flex;gap:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);border-radius:100px;padding:7px 7px 7px 22px}
+.hero-cap .email-row input{flex:1;background:none;border:none;outline:none;color:#F7F0F6;font-family:var(--sans);font-size:16px;min-width:0}
+.hero-cap .email-row input::placeholder{color:rgba(247,240,246,.44)}
+.hero-cap .email-row button{border:0;cursor:pointer;font-family:var(--sans);font-weight:700;font-size:16px;color:#150C1E;padding:14px 28px;border-radius:100px;background:linear-gradient(115deg,#F5ADCE 0%,#C8A0F0 38%,#7EB8FF 68%,#F5ADCE 100%)}
+.hero-cap .email-done{display:none;align-items:center;justify-content:center;gap:10px;padding:16px;border-radius:100px;border:1px solid rgba(168,230,193,.4);background:rgba(168,230,193,.1);color:#A8E6C1;font-weight:600}
+.hero-cap .email-micro{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:rgba(247,240,246,.44);margin-top:14px}
+.posts-k{margin-bottom:18px}
+@media(max-width:520px){.hero-cap .email-row{flex-direction:column;border-radius:22px;padding:14px}}
 @media(max-width:600px){.top{flex-wrap:nowrap;padding:22px 20px}.top nav{flex-wrap:nowrap}.top nav a:not(.cta):not([href="/home"]){display:none}.top nav{gap:16px}.top nav a{font-size:14px}.top nav a.cta{padding:8px 16px}.post{padding:28px 24px}}
 </style>
 </head>
@@ -85,10 +112,22 @@ footer a{color:var(--soft);text-decoration:none;margin:0 10px}
 <main class="wrap">
   <div class="hero">
     <div class="eyebrow">The Prinfluence Blog</div>
-    <h1>Everything I've <em>written.</em></h1>
-    <p class="intro">Straight answers for beginner UGC creators: how to pitch brands, what to charge, and how to land your first paid deal without a big following.</p>
+    <h1>UGC tips for creators, <em>free every Sunday.</em></h1>
+    <p class="intro"><span class="spark">✦</span>Get the newest article in your inbox. One short email every Sunday with a real AI workflow you can use whether you're building a brand or your creator business.</p>
+    <div class="hero-cap">
+      <div class="gift">The 50 AI Prompts Toolkit <small>FREE</small></div>
+      <form data-email-form>
+        <div class="email-row">
+          <input type="email" placeholder="you@email.com" required aria-label="Email address" />
+          <button type="submit">Subscribe</button>
+        </div>
+        <div class="email-done" data-email-done><span>✓</span> You're in. Check your inbox to confirm.</div>
+      </form>
+      <p class="email-micro">No spam. Unsubscribe anytime.</p>
+    </div>
   </div>
 
+  <div class="eyebrow posts-k">Latest article</div>
   <section class="posts" aria-label="Articles">
     <a class="post" href="/blog/portfolio-ready-no-ugc-deals">
       <div class="tag">UGC for Beginners</div>
@@ -98,9 +137,12 @@ footer a{color:var(--soft);text-decoration:none;margin:0 10px}
     </a>
   </section>
 
+
+
   <footer>
     <a href="/home">Home</a><a href="/creators">For Creators</a><a href="/brands">For Brands</a><a href="/about">About</a><a href="/deal-worthy-free-class.html">Free class</a>
   </footer>
 </main>
+<script src="/prinfluence.js"></script>
 </body>
 </html>
