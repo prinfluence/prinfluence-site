@@ -296,6 +296,18 @@ exports.handler = async function (event) {
       return { statusCode: 200, headers, body: JSON.stringify({ success: true, message: "Saved but email not configured yet." }) };
     }
 
+    // Add the subscriber to "The Refresh" list in Resend so they get the Sunday newsletter.
+    // Resend handles their unsubscribe link and one-click unsubscribe for Broadcasts.
+    // A failure here never blocks the welcome emails below.
+    const refreshSegmentId = process.env.RESEND_REFRESH_SEGMENT_ID || "8c66d43b-ee18-460b-8a44-d5e7ad03a5c8";
+    await fetch("https://api.resend.com/contacts", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${resendKey}` },
+      body: JSON.stringify({ email, unsubscribed: false, segments: [{ id: refreshSegmentId }] }),
+    })
+      .then(async (res) => { if (!res.ok) console.error("Resend contact add failed:", await res.text().catch(() => res.status)); })
+      .catch((err) => console.error("Resend contact add failed:", err));
+
     const toolkitUrl = `${siteUrl}/ai-prompts-toolkit.html`;
     // Subscribers (homepage popup or newsletter form) get the free toolkit email
     const isPopup = context === "popup" || context === "newsletter";
