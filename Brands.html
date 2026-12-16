@@ -76,7 +76,10 @@
   .svc li { font-size: 14px; color: var(--ink-2); display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
   .svc li::before { content: "✦"; color: var(--gold); font-size: 11px; margin-top: 3px; flex-shrink: 0; }
   .svc .btn { margin-top: 24px; justify-content: center; }
-  @media (max-width: 880px) { .svc-grid { grid-template-columns: 1fr; max-width: 460px; } }
+  .svc.svc-wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(20px, 3vw, 48px); align-items: start; }
+  .svc.svc-wide ul { margin-top: 0; padding-top: 0; border-top: 0; }
+  .svc.svc-wide .svc-wide-r { border-left: 1px solid var(--line); padding-left: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; }
+  @media (max-width: 880px) { .svc-grid { grid-template-columns: 1fr; max-width: 460px; } .svc.svc-wide { grid-template-columns: 1fr; } .svc.svc-wide .svc-wide-r { border-left: 0; padding-left: 0; } .svc.svc-wide ul { margin-top: 4px; padding-top: 18px; border-top: 1px solid var(--line); } }
 
   /* HOW IT WORKS */
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 40px); }
@@ -161,7 +164,7 @@
         <div class="b-hero-copy">
           <span class="eyebrow reveal">For brands</span>
           <h1 class="reveal d1">We don't just make content. We build your <em>marketing system.</em></h1>
-          <p class="sub reveal d2">AI-powered UGC, content scaling and SEO strategy for travel, lifestyle and tech brands ready to grow — without growing headcount.</p>
+          <p class="sub reveal d2">AI-powered UGC, content scaling, SEO strategy and website builds for travel, lifestyle and tech brands ready to grow — without growing headcount.</p>
           <div class="cta-row reveal d3">
             <a class="btn btn-gold-grad btn-lg" href="portfolio.html" target="_blank">Take a peek at my portfolio <span class="arr">→</span></a>
             <span class="micro">Free · 30 min · no pressure</span>
@@ -186,8 +189,8 @@
     <div class="wrap">
       <div class="sec-head reveal" style="margin-bottom:48px;">
         <span class="eyebrow">Ways to work together</span>
-        <h2 class="sec-title">Three ways to put AI <em>to work</em></h2>
-        <p class="sec-desc">Start with an audit, scale your content, or build long-term search growth. Most brands begin with one and grow into a system.</p>
+        <h2 class="sec-title">Four ways to put AI <em>to work</em></h2>
+        <p class="sec-desc">Start with an audit, scale your content, build long-term search growth, or get a new website live. Most brands begin with one and grow into a system.</p>
       </div>
       <div class="svc-grid">
         <div class="svc reveal">
@@ -229,6 +232,23 @@
             <li>Bundles with Content Scaling</li>
           </ul>
           <a class="btn btn-ghost" href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank">Add SEO growth</a>
+        </div>
+        <div class="svc svc-wide reveal d3">
+          <div class="svc-wide-l">
+            <div class="svc-num">04</div>
+            <h3>Website Design &amp; Build</h3>
+            <div class="price">$500 <span>Flat · one-time</span></div>
+            <p>A clean, modern website that tells people what you do and gets them to call, book or buy. Built fast with AI, live within 12 hours, and yours to keep. No monthly fees.</p>
+          </div>
+          <div class="svc-wide-r">
+            <ul>
+              <li>Custom design for your business</li>
+              <li>Live within 12 hours</li>
+              <li>Mobile-friendly and easy to update</li>
+              <li>No monthly fees or hidden extras</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank">Get a website</a>
+          </div>
         </div>
       </div>
     </div>

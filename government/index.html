@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Government Services | Prinfluence</title>
-<meta name="description" content="Prinfluence provides staff training, outreach video production and social media content for public agencies. Towson, Maryland. eMMA Vendor ID SUP1112506." />
+<title>Procurement Services | Prinfluence</title>
+<meta name="description" content="Prinfluence provides staff training, outreach video production, website development and social media content for public agencies, plus websites for Maryland small businesses. Towson, Maryland. eMMA Vendor ID SUP1112506." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
@@ -51,7 +51,7 @@ section.sec{padding:clamp(72px,9vw,112px) 0 0}
 h2{font-family:var(--disp);font-weight:500;font-size:clamp(32px,4.2vw,48px);line-height:1.08;letter-spacing:-.02em;margin:12px 0 0;text-wrap:balance}
 h2 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sec-head p{color:var(--ink2);margin:0;max-width:52ch;text-wrap:pretty}
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px}@media(max-width:1180px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px 28px 28px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
 .card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--grad)}
 .card:hover{transform:translateY(-4px);border-color:#CFC6EE;box-shadow:0 30px 60px -36px rgba(74,60,140,.45)}
@@ -104,18 +104,19 @@ footer a{color:var(--faint)}
 
 .btn{white-space:nowrap}
 @media(max-width:480px){.nav-links .btn{padding:9px 13px;font-size:12.5px;letter-spacing:0}html,body{overflow-x:hidden}}
+.sb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}.sb-price{font-family:var(--disp);font-size:44px;line-height:1;margin:14px 0 10px;color:var(--ink)}.sb-price small{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-left:8px}@media(max-width:900px){.sb{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <nav class="nav"><div class="wrap">
-<a class="logo" href="#top"><span><em>Prinfluence</em></span><small>Government</small></a>
-<div class="nav-links"><a href="#top">Services</a><a href="procurement-details.html">Procurement Details</a><a href="#contact">Contact</a><a class="btn btn-grad" href="mailto:prin.nwoye@gmail.com?subject=Capability%20Statement%20Request">Request Capability Statement</a></div>
+<a class="logo" href="#top"><span><em>Prinfluence</em></span><small>Procurement</small></a>
+<div class="nav-links"><a href="#top">Services</a><a href="procurement-details.html">Procurement Details</a><a href="#small-business">Small Business Websites</a><a href="#contact">Contact</a><a class="btn btn-grad" href="mailto:prin.nwoye@gmail.com?subject=Capability%20Statement%20Request">Request Capability Statement</a></div>
 </div></nav>
 <header class="hero" id="top" data-screen-label="Gov / Hero"><div class="wrap">
-<span class="eyebrow">Public sector services · Towson, Maryland<img class="md-flag" src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Maryland.svg" alt="Maryland flag" /></span>
-<h1>Training and video that help agencies <em>reach people.</em></h1>
-<p class="lede">Prinfluence is a Maryland small business that helps public agencies train their staff and create short videos that get their message across.</p>
-<div class="hero-ctas"><a class="btn btn-grad" href="mailto:prin.nwoye@gmail.com?subject=Capability%20Statement%20Request">Request capability statement <span>→</span></a><a class="btn btn-line" href="procurement-details.html">Procurement details</a></div>
+<span class="eyebrow">Public sector and small business services · Towson, Maryland<img class="md-flag" src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Maryland.svg" alt="Maryland flag" /></span>
+<h1>Training, website and video creation that help agencies <em>reach people.</em></h1>
+<p class="lede">Prinfluence is a Maryland small business that helps public agencies train their staff, create short videos and build websites that get their message across. We build websites for local small businesses, too.</p>
+<div class="hero-ctas"><a class="btn btn-grad" href="mailto:prin.nwoye@gmail.com?subject=Capability%20Statement%20Request">Request capability statement <span>→</span></a><a class="btn btn-line" href="procurement-details.html">Procurement details</a><a class="btn btn-line" href="#small-business">Small business websites</a></div>
 <dl class="facts">
 <div><dt>Business</dt><dd>Maryland small business</dd></div>
 <div><dt>Location</dt><dd>Towson, MD</dd></div>
@@ -125,11 +126,18 @@ footer a{color:var(--faint)}
 </div></header>
 <main class="wrap">
 <section class="sec" id="services" data-screen-label="Gov / Services">
-<div class="sec-head"><div><span class="eyebrow">Core services</span><h2>What Prinfluence <em>delivers.</em></h2></div><p>Three services for county and state departments, scoped to your program and delivered end to end.</p></div>
+<div class="sec-head"><div><span class="eyebrow">Core services</span><h2>What Prinfluence <em>delivers.</em></h2></div><p>Four services for county and state departments, scoped to your program and delivered end to end.</p></div>
 <div class="svc">
 <article class="card"><span class="card-n">01</span><h3>Staff Training</h3><p>Practical sessions that help teams serve the public better and work more efficiently.</p><ul><li>Customer service</li><li>Communication</li><li>Using AI tools at work</li><li>In person or virtual</li></ul></article>
 <article class="card"><span class="card-n">02</span><h3>Video Production</h3><p>Short videos that explain programs clearly and reach the right audience.</p><ul><li>Outreach and public education</li><li>Recruitment videos</li><li>Script to final edit</li></ul></article>
 <article class="card"><span class="card-n">03</span><h3>Outreach Content</h3><p>Social media content that helps your programs reach the people they serve.</p><ul><li>Social media posts and short clips</li><li>Program awareness campaigns</li><li>Content built for each platform</li></ul></article>
+<article class="card"><span class="card-n">04</span><h3>Website Development</h3><p>Clear, modern websites and pages that explain your programs and help residents take the next step.</p><ul><li>Program and agency websites</li><li>Landing pages for campaigns and events</li><li>Mobile-friendly design</li><li>Launched fast, easy to update</li></ul></article>
+</div>
+</section>
+<section class="sec" id="small-business" data-screen-label="Gov / Small business websites">
+<div class="sb">
+<div><span class="eyebrow">For small businesses</span><h2>Websites for Maryland <em>small businesses, too.</em></h2><p style="color:var(--ink2);margin:16px 0 0;max-width:46ch">The same website service public agencies use, built for local businesses. A clean, modern site that tells people what you do and gets them to call, book or buy.</p><div class="hero-ctas"><a class="btn btn-grad" href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank" rel="noopener">Book a 15-minute call <span>→</span></a><a class="btn btn-line" href="tel:+12404447147">Call 240-444-7147</a></div></div>
+<article class="card sb-card"><span class="card-n">Website Design &amp; Build</span><div class="sb-price">$500 <small>flat, one-time</small></div><p>Yours to keep, with no monthly fees or hidden extras.</p><ul><li>Custom design for your business</li><li>Live within 12 hours</li><li>Mobile-friendly and easy to update</li><li>No monthly fees</li></ul></article>
 </div>
 </section>
 <section class="sec" data-screen-label="Gov / Who we serve">
@@ -138,7 +146,9 @@ footer a{color:var(--faint)}
 <div class="who-list">
 <div>County departments<span>Training and outreach</span></div>
 <div>State agencies<span>Public education</span></div>
-<div>Municipal offices<span>Resident communication</span></div>
+<div>Municipal offices<span>Resident communication and websites</span></div>
+<div>Small businesses<span>Websites that bring in customers</span></div>
+<div>School systems<span>Training and outreach videos</span></div>
 <div>HR and recruitment<span>Hiring videos and onboarding</span></div>
 </div>
 </div>
@@ -148,7 +158,7 @@ footer a{color:var(--faint)}
 <div class="steps">
 <div class="step"><b>1</b><h4>Discovery call</h4><p>A 15-minute call to understand your department's goals and audience.</p></div>
 <div class="step"><b>2</b><h4>Quote and scope</h4><p>A written scope and quote, along with the capability statement.</p></div>
-<div class="step"><b>3</b><h4>Deliver</h4><p>Training sessions, videos or content produced on your timeline.</p></div>
+<div class="step"><b>3</b><h4>Deliver</h4><p>Training sessions, videos, websites or content produced on your timeline.</p></div>
 <div class="step"><b>4</b><h4>Hand off</h4><p>Final files and materials delivered, ready for your team to use.</p></div>
 </div>
 </section>
@@ -157,11 +167,11 @@ footer a{color:var(--faint)}
 <ul class="cap-list"><li>Core competencies</li><li>Company data and vendor ID</li><li>Service descriptions</li><li>Point of contact</li></ul>
 </div></section>
 <section class="contact" id="contact" data-screen-label="Gov / Contact">
-<div><span class="eyebrow">Contact</span><h2>Let's talk about your <em>training or outreach needs.</em></h2><p style="color:var(--ink2);margin:16px 0 0;max-width:44ch">Reach out by phone or email to set up a 15-minute call or request the capability statement.</p><div class="hero-ctas"><a class="btn btn-grad" href="mailto:prin.nwoye@gmail.com">Email Prin <span>→</span></a><a class="btn btn-line" href="tel:+12404447147">Call 240-444-7147</a></div></div>
+<div><span class="eyebrow">Contact</span><h2>Let's talk about your <em>training, website or outreach needs.</em></h2><p style="color:var(--ink2);margin:16px 0 0;max-width:44ch">Reach out by phone or email to set up a 15-minute call or request the capability statement.</p><div class="hero-ctas"><a class="btn btn-grad" href="mailto:prin.nwoye@gmail.com">Email Prin <span>→</span></a><a class="btn btn-line" href="tel:+12404447147">Call 240-444-7147</a></div></div>
 <div class="card-contact">
 <h3>Prin Nwoye</h3>
 <div class="role">Founder and Principal Consultant, Prinfluence</div>
-<div class="tags"><span>Staff Training</span><span>Video Production</span><span>Outreach Content</span></div>
+<div class="tags"><span>Staff Training</span><span>Video Production</span><span>Website Development</span><span>Outreach Content</span></div>
 <dl class="rows">
 <div><dt>Email</dt><dd><a href="mailto:prin.nwoye@gmail.com">prin.nwoye@gmail.com</a></dd></div>
 <div><dt>Phone</dt><dd><a href="tel:+12404447147">240-444-7147</a></dd></div>
