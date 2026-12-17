@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pay Prin: Your Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;background:#F7F6F3;color:#1A1A1A;min-height:100vh;display:flex;justify-content:center;padding:40px 18px 48px}
+  main{width:100%;max-width:440px}
+  .brand{background:#fff;border:1px solid #E6E3DD;border-radius:14px;padding:8px 18px;display:inline-flex;align-items:center}
+  .brandrow{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+  .sub-brand{font-family:Inter,system-ui,sans-serif;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#7A766F}
+  .logo{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:28px;line-height:1.6;letter-spacing:-.01em;background:linear-gradient(115deg,#E07AAE 0%,#8B6FD6 50%,#4A7FE0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h1{font-size:30px;line-height:1.2;margin:10px 0 0;font-weight:700;letter-spacing:-.01em}
+  .price{display:flex;align-items:baseline;gap:10px;margin:24px 0 0}
+  .price b{font-size:48px;font-weight:700;letter-spacing:-.02em}
+  .price span{color:#7A766F;font-size:16px}
+  ul{list-style:none;padding:0;margin:22px 0 30px;display:grid;gap:10px;border-top:1px solid #E6E3DD;padding-top:22px}
+  li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#4A4741;line-height:1.45}
+  li svg{flex:none;margin-top:2px}
+  .label{font-size:13px;font-weight:600;color:#7A766F;margin:0 0 10px}
+  .pay{display:flex;align-items:center;gap:14px;width:100%;padding:16px 18px;border-radius:14px;text-decoration:none;color:#1A1A1A;background:#fff;border:1px solid #E6E3DD;margin-bottom:10px;transition:border-color .15s,box-shadow .15s}
+  .pay:hover{border-color:#1A1A1A;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .dot{flex:none;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;color:#fff}
+  .txt{flex:1;display:flex;flex-direction:column}
+  .txt strong{font-size:16px;font-weight:600}
+  .txt small{font-size:13px;color:#7A766F;margin-top:2px}
+  .pay svg.arrow{flex:none;color:#A8A39A}
+  .first{background:#1A1A1A;color:#fff;border-color:#1A1A1A}
+  .first .txt small{color:#BDB8AE}
+  .first svg.arrow{color:#fff}
+  .first:hover{border-color:#1A1A1A;background:#2A2A2A}
+  .note{margin-top:22px;padding:16px 18px;border-radius:14px;background:#EFEDE8;font-size:14px;line-height:1.5;color:#4A4741}
+  .note a{color:#1A1A1A;font-weight:600}
+  footer{margin-top:28px;color:#9A958C;font-size:13px;text-align:center}
+  footer a{color:#7A766F}
+</style>
+</head>
+<body>
+<main>
+  <div class="brandrow"><div class="brand"><em class="logo" role="img" aria-label="Prinfluence">Prinfluence</em></div><span class="sub-brand">· Websites</span></div>
+  <h1>You're one step away from going live.</h1>
+
+  <div class="price"><b>$500</b><span>flat, one time</span></div>
+
+  <ul>
+    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Live within 12 hours of payment</li>
+    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No monthly fees, and free fixes forever</li>
+    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Only ongoing cost: about $15 a year for your web address</li>
+    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Big redesigns (over half the site): flat $50</li>
+  </ul>
+
+  <p class="label">Choose how to pay</p>
+
+  <a class="pay first" href="https://cash.app/$abbasprincess7/500" target="_blank" rel="noopener">
+    <span class="dot" style="background:#00C244" aria-hidden="true">$</span>
+    <span class="txt"><strong>Cash App</strong><small>$abbasprincess7</small></span>
+    <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <a class="pay" href="https://venmo.com/u/Prinfluence?txn=pay&amp;amount=500&amp;note=Website%20build" target="_blank" rel="noopener">
+    <span class="dot" style="background:#3D95CE" aria-hidden="true">V</span>
+    <span class="txt"><strong>Venmo</strong><small>@Prinfluence</small></span>
+    <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <a class="pay" href="https://buy.stripe.com/00wbJ2cmcf4b5Jq7B52go0a" target="_blank" rel="noopener">
+    <span class="dot" style="background:#7A73E8" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+    <span class="txt"><strong>Debit or credit card</strong><small>Secure checkout with Stripe</small></span>
+    <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <div class="note">After you pay, text a screenshot to <a href="sms:+12404447147">240-444-7147</a>. Your site goes live within 12 hours, and I'll text you the moment it's up.</div>
+
+  <footer>Questions? Call or text Prin at <a href="tel:+12404447147">240-444-7147</a></footer>
+</main>
+</body>
+</html>
