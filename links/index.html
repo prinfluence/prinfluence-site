@@ -202,7 +202,7 @@ a:hover{color:#A93567}
   </main>
 
   <div onClick="{{ close }}" style="position:fixed;inset:0;z-index:50;background:rgba(42,30,46,0.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);transition:opacity .3s;opacity:{{ sheetOpacity }};pointer-events:{{ sheetPointer }}"></div>
-  <div role="dialog" aria-label="Checkout" style="position:fixed;left:0;right:0;bottom:0;z-index:60;max-width:460px;margin:0 auto;padding:10px 20px calc(24px + env(safe-area-inset-bottom));border-radius:28px 28px 0 0;background:#FFFBF8;border:2px solid #2A1E2E;border-bottom:none;transition:transform .42s cubic-bezier(.2,.8,.2,1);transform:{{ sheetTransform }};display:flex;flex-direction:column;gap:18px">
+  <div role="dialog" aria-label="Checkout" style="position:fixed;left:0;right:0;bottom:0;z-index:60;max-width:460px;margin:0 auto;padding:10px 20px calc(24px + env(safe-area-inset-bottom));border-radius:28px 28px 0 0;background:#FFFBF8;border:2px solid #2A1E2E;border-bottom:none;transition:transform .42s cubic-bezier(.2,.8,.2,1),visibility 0s linear {{ sheetDelay }};visibility:{{ sheetVis }};transform:{{ sheetTransform }};display:flex;flex-direction:column;gap:18px">
     <div style="width:42px;height:5px;border-radius:5px;background:#D9CCD6;align-self:center"></div>
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px">
       <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
@@ -289,6 +289,8 @@ class Component extends DCLogic {
       products: ['dealworthy', 'tracker', 'pitch', 'funnel'].map(prod),
       sel: { ...s, showWas: showCompare && !!s.was },
       sheetTransform: this.state.open ? 'translateY(0)' : 'translateY(110%)',
+      sheetVis: this.state.open ? 'visible' : 'hidden',
+      sheetDelay: this.state.open ? '0s' : '.42s',
       sheetOpacity: this.state.open ? 1 : 0,
       sheetPointer: this.state.open ? 'auto' : 'none',
       close: () => this.setState({ open: false })
