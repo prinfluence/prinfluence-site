@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="prinfluence.css" />
+<link rel="stylesheet" href="prinfluence-v2.css" />
 <style>
   /* ===== RESOURCES — balanced dark ===== */
   .theme-dark {
@@ -146,7 +147,7 @@
   gtag("config", "G-HHHE3BLPL3");
 </script>
 </head>
-<body class="theme-dark">
+<body class="theme-dark nx">
 
   <!-- NAV -->
   <nav class="nav">
@@ -180,12 +181,13 @@
   </div>
 
   <!-- HERO + EMAIL -->
+  <!-- HERO (original) -->
   <header class="r-hero" data-screen-label="Resources / Hero">
     <div class="wrap">
       <span class="eyebrow center reveal">Free resources</span>
       <h1 class="reveal d1">AI tips for creators &amp; marketers — <span class="grad">free, weekly.</span></h1>
       <p class="sub reveal d2"><span class="gift-star" style="color:#5FD38D;margin-right:6px;">✦</span>Get the playbook in your inbox. One short email a week with a real AI workflow you can use whether you're building a brand or your creator business.</p>
-      <div class="email-cap reveal d3">
+      <div class="email-cap reveal d3" id="subscribe" style="scroll-margin-top:120px;">
         <div class="gift"><div class="gift-list"><span>The 50 AI Prompts Toolkit <small>FREE</small></span></div></div>
         <form data-email-form>
           <div class="email-row">
@@ -200,137 +202,121 @@
   </header>
 
   <!-- BLOG -->
-  <section class="sec sec-tight" data-screen-label="Resources / Blog">
+  <section class="nx-sec alt" data-screen-label="Resources / Blog">
     <div class="wrap">
-      <div class="blog-head">
-        <div class="sec-head reveal">
-          <span class="eyebrow">From the blog</span>
-          <h2 class="sec-title">Latest from the blog</h2>
-          <p class="sec-desc">Deep dives on using AI to optimize content — fresh tactics for brands and creators.</p>
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">From the blog</span>
+          <h2 class="nx-h2">Latest from <em>the blog.</em></h2>
+          <p class="nx-lead">Deep dives on using AI to grow, with fresh tactics for brands and creators.</p>
         </div>
         <a class="btn btn-ghost reveal d1" href="/blog" style="border-color:rgba(255,255,255,0.2);color:#fff;">All posts <span class="arr">→</span></a>
       </div>
-
-      <!-- Featured: latest post -->
-      <a class="blog-featured reveal" href="/blog/portfolio-ready-no-ugc-deals">
-        <div class="bf-img">
-          <span class="bf-flag">✦ New</span>
-          <img class="bf-photo" src="/assets/blog/penthouse-city-view-card.webp" alt="Bright penthouse bedroom with floor-to-ceiling windows and a city view" loading="lazy" />
-        </div>
-        <div class="bf-body">
-          <div class="bf-meta"><span>UGC for Beginners</span><span>8 min read</span><span>Nov 2026</span></div>
+      <a class="nx-card nx-feature reveal" href="/blog/portfolio-ready-no-ugc-deals">
+        <div class="img"><img src="/assets/blog/penthouse-city-view-card.webp" alt="Bright penthouse bedroom with floor-to-ceiling windows and a city view" loading="lazy" /><span class="nx-tag live">✦ New</span></div>
+        <div class="body">
+          <div class="nx-meta"><span>UGC for Beginners</span><span>8 min read</span><span>Nov 2026</span></div>
           <h3>Portfolio Ready but No UGC Deals? Why Brands Ignore Your Applications (and What to Fix)</h3>
           <p>Brands skip most UGC applications in seconds. Here's what they screen for, why yours gets passed over, and the fixes that get a yes.</p>
-          <span class="bf-link">Read the post <span class="arr">→</span></span>
+          <span class="nx-link">Read the post <span class="arr">→</span></span>
         </div>
       </a>
+      <div class="nx-rows reveal" style="margin-top:28px;">
+        <div class="nx-row"><span class="cat">SEO</span><span class="tt">How to Rank #1 With AI Without Sounding Like a Robot<small>The editing pass that makes AI-written content rank and read like you.</small></span><span class="nx-tag soon">Coming soon</span></div>
+        <div class="nx-row"><span class="cat">Workflow</span><span class="tt">One Idea, 20 Posts: My AI Repurposing System<small>Turn a single video or article into a month of on-brand content.</small></span><span class="nx-tag soon">Coming soon</span></div>
+        <div class="nx-row"><span class="cat">Tools</span><span class="tt">The AI Marketing Stack Replacing Whole Teams<small>Seven tools that quietly do the work of a full department.</small></span><span class="nx-tag soon">Coming soon</span></div>
+      </div>
+    </div>
+  </section>
 
-      <!-- Recent posts -->
-      <div class="blog-grid">
-        <a class="blog-card reveal" href="#">
-          <div class="blog-thumb"><span class="blog-cat">SEO</span><image-slot id="r-blog-1" shape="rect" placeholder="Post 1 cover"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New posts dropping soon</span></span></div>
-          <h4>How to Rank #1 With AI Without Sounding Like a Robot</h4>
-          <p>The editing pass that makes AI-written content actually rank — and read like you.</p>
-          <div class="bc-meta">6 min read</div>
+  <!-- FREE RIGHT NOW -->
+  <section class="nx-sec tight" data-screen-label="Resources / Free now">
+    <div class="wrap">
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">Free right now</span>
+          <h2 class="nx-h2">Start with these, <em>no purchase needed.</em></h2>
+        </div>
+      </div>
+      <div class="nx-g2">
+        <a class="nx-card glow-rose reveal" href="deal-worthy-free-class.html">
+          <span class="nx-tag live">Free class</span>
+          <h3>Your First Paid Brand Deal</h3>
+          <p>The 3-sentence cold pitch that gets replies, how to price your first video, and the reply that turns a gifted collab into a paid one. Plus 3 free templates.</p>
+          <span class="nx-link">Watch free <span class="arr">→</span></span>
         </a>
-        <a class="blog-card reveal d1" href="#">
-          <div class="blog-thumb"><span class="blog-cat">Workflow</span><image-slot id="r-blog-2" shape="rect" placeholder="Post 2 cover"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New posts dropping soon</span></span></div>
-          <h4>One Idea, 20 Posts: My AI Repurposing System</h4>
-          <p>Turn a single video or article into a month of on-brand content, on autopilot.</p>
-          <div class="bc-meta">7 min read</div>
-        </a>
-        <a class="blog-card reveal d2" href="#">
-          <div class="blog-thumb"><span class="blog-cat">Tools</span><image-slot id="r-blog-3" shape="rect" placeholder="Post 3 cover"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New posts dropping soon</span></span></div>
-          <h4>The AI Marketing Stack Replacing Whole Teams</h4>
-          <p>Seven tools that quietly do the work of a full department — and how they fit together.</p>
-          <div class="bc-meta">9 min read</div>
+        <a class="nx-card glow-gold reveal d1" href="#subscribe">
+          <span class="nx-tag live">Free with The Refresh</span>
+          <h3>The 50 AI Prompts Toolkit</h3>
+          <p>Copy-and-paste prompts for content, pitching and marketing, for brands and creators alike. Use them in any AI tool.</p>
+          <span class="nx-link">Subscribe to get it <span class="arr">→</span></span>
         </a>
       </div>
     </div>
   </section>
 
   <!-- YOUTUBE -->
-  <section class="sec sec-tight" data-screen-label="Resources / Videos">
+  <section class="nx-sec" data-screen-label="Resources / Videos">
     <div class="wrap">
-      <div class="yt-head">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Watch on YouTube</span>
-          <h2 class="sec-title">Latest videos</h2>
-          <p class="sec-desc">Every video is built for both sides of the table — the same AI workflow, useful to brands and creators alike.</p>
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker rose">Watch on YouTube</span>
+          <h2 class="nx-h2">Latest <em>videos.</em></h2>
+          <p class="nx-lead">Every video is built for both sides of the table: the same AI workflow, useful to brands and creators alike.</p>
         </div>
         <a class="btn reveal d1 js-yt" href="https://www.youtube.com/watch?v=Z4qtU-tigJA" target="_blank" rel="noopener" style="background:linear-gradient(115deg,#CE4E84 0%,#A93567 45%,#C5A062 100%);color:#fff;border:none;font-weight:600;">Subscribe on YouTube <span class="arr">→</span></a>
       </div>
-      <div class="yt-grid">
-        <a class="yt-card reveal" href="https://www.youtube.com/watch?v=Z4qtU-tigJA" target="_blank" rel="noopener">
-          <div class="yt-thumb"><img class="yt-img" src="https://i.ytimg.com/vi/Z4qtU-tigJA/hqdefault.jpg" alt="How I Landed My First Brand Deal in Less Than 2 Days" loading="lazy" /><span class="yt-new">New</span><span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span></div>
-          <div class="yt-title">How I Landed My First Brand Deal in Less Than 2 Days</div>
-          <div class="yt-desc">The exact steps I took to go from zero to a signed brand deal in under 48 hours, and how you can do the same.</div>
-          <div class="yt-meta">Watch now · Latest</div>
-        </a>
-        <a class="yt-card reveal d1" href="#">
-          <div class="yt-thumb"><image-slot id="r-yt-2" shape="rect" placeholder="Thumbnail 2"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New videos dropping soon</span></span><span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span></div>
-          <div class="yt-title">I made a month of content in a single day with AI</div>
-          <div class="yt-desc">The exact end-to-end workflow — from idea to scheduled posts.</div>
-          <div class="yt-meta">14 min</div>
-        </a>
-        <a class="yt-card reveal d2" href="#">
-          <div class="yt-thumb"><image-slot id="r-yt-3" shape="rect" placeholder="Thumbnail 3"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New videos dropping soon</span></span><span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span></div>
-          <div class="yt-title">The AI content system, explained start to finish</div>
-          <div class="yt-desc">How the agents, prompts and approval steps actually fit together.</div>
-          <div class="yt-meta">19 min</div>
-        </a>
-        <a class="yt-card reveal" href="#">
-          <div class="yt-thumb"><image-slot id="r-yt-4" shape="rect" placeholder="Thumbnail 4"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New videos dropping soon</span></span><span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span></div>
-          <div class="yt-title">5 AI tools I use every single week (and why)</div>
-          <div class="yt-desc">My current stack for content, research and outreach.</div>
-          <div class="yt-meta">12 min</div>
-        </a>
-        <a class="yt-card reveal d1" href="#">
-          <div class="yt-thumb"><image-slot id="r-yt-5" shape="rect" placeholder="Thumbnail 5"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New videos dropping soon</span></span><span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span></div>
-          <div class="yt-title">AI agents that run your content while you sleep</div>
-          <div class="yt-desc">Build a team of AI agents that plan, write and schedule — hands-off, on autopilot.</div>
-          <div class="yt-meta">9 min</div>
-        </a>
-        <a class="yt-card reveal d2" href="#">
-          <div class="yt-thumb"><image-slot id="r-yt-6" shape="rect" placeholder="Thumbnail 6"></image-slot><span class="coming-soon"><span class="cs-pill"><span class="spk">✦</span> Coming soon</span><span class="cs-sub">New videos dropping soon</span></span><span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span></div>
-          <div class="yt-title">I Used Claude to Hit #1 on Google (Steal My Exact SEO Workflow)</div>
-          <div class="yt-desc">The AI-powered SEO system that's quietly outranking everyone — do it yourself.</div>
-          <div class="yt-meta">16 min</div>
-        </a>
+      <div class="nx-split">
+        <div class="reveal">
+          <a class="nx-video" href="https://www.youtube.com/watch?v=Z4qtU-tigJA" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/Z4qtU-tigJA/hqdefault.jpg" alt="How I Landed My First Brand Deal in Less Than 2 Days" loading="lazy" />
+            <span class="badge">New</span>
+            <span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span>
+          </a>
+          <div class="nx-vmeta">
+            <h3>How I Landed My First Brand Deal in Less Than 2 Days</h3>
+            <p>The exact steps I took to go from zero to a signed brand deal in under 48 hours, and how you can do the same.</p>
+          </div>
+        </div>
+        <div class="nx-card reveal d1">
+          <span class="nx-kicker">Up next on the channel</span>
+          <div class="nx-rows" style="margin-top:14px;border-top:0;">
+            <div class="nx-row" style="grid-template-columns:1fr auto;"><span class="tt">I made a month of content in a single day with AI</span><span class="nx-tag soon">Soon</span></div>
+            <div class="nx-row" style="grid-template-columns:1fr auto;"><span class="tt">The AI content system, explained start to finish</span><span class="nx-tag soon">Soon</span></div>
+            <div class="nx-row" style="grid-template-columns:1fr auto;"><span class="tt">5 AI tools I use every single week (and why)</span><span class="nx-tag soon">Soon</span></div>
+            <div class="nx-row" style="grid-template-columns:1fr auto;"><span class="tt">AI agents that run your content while you sleep</span><span class="nx-tag soon">Soon</span></div>
+            <div class="nx-row" style="grid-template-columns:1fr auto;border-bottom:0;"><span class="tt">I Used Claude to Hit #1 on Google (Steal My Exact SEO Workflow)</span><span class="nx-tag soon">Soon</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- FREEBIES (coming soon) -->
-  <section class="sec" style="background:var(--paper-2);" data-screen-label="Resources / Downloads">
+  <!-- COMING SOON DOWNLOADS -->
+  <section class="nx-sec alt" data-screen-label="Resources / Downloads">
     <div class="wrap">
-      <div class="sec-head reveal" style="margin-bottom:44px;">
-        <span class="eyebrow">Free downloads coming soon</span>
-        <h2 class="sec-title">Grab a head start</h2>
-        <p class="sec-desc">A few free templates on the way to help you get going — no purchase needed.</p>
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">Free downloads coming soon</span>
+          <h2 class="nx-h2">More head starts <em>on the way.</em></h2>
+        </div>
+        <p class="nx-lead" style="max-width:24em;margin-top:0;">Subscribe to The Refresh and you'll get each one the day it drops.</p>
       </div>
-      <div class="dl-grid">
-        <div class="dl reveal">
-          <span class="dl-soon"><span class="spk">✦</span> Coming soon</span>
-          <div class="dk">Swipe file</div>
-          <h3>The 100 Hook Bank</h3>
-          <p>100 proven high-performing hooks for <span style="color:#5FD38D;font-weight:600;">this month</span>, sorted by format, so you never stare at a blank caption again. Free.</p>
-          <span class="btn is-soon">Coming soon</span>
-        </div>
-        <div class="dl reveal d1">
-          <span class="dl-soon"><span class="spk">✦</span> Coming soon</span>
-          <div class="dk">Notion</div>
-          <h3>AI Content Calendar</h3>
-          <p>A plug-and-play calendar to plan a month of content with AI prompts baked into every slot.</p>
-          <span class="btn is-soon">Coming soon</span>
-        </div>
-        <div class="dl reveal d2">
-          <span class="dl-soon"><span class="spk">✦</span> Coming soon</span>
-          <div class="dk">Checklist</div>
-          <h3>Brand Deal Contract Checklist</h3>
-          <p>The clauses to look for before you sign: usage rights, exclusivity, payment terms and revisions.</p>
-          <span class="btn is-soon">Coming soon</span>
-        </div>
+      <div class="nx-g3">
+        <div class="nx-card reveal"><span class="nx-tag soon">Swipe file</span><h4>The 100 Hook Bank</h4><p>100 high-performing hooks for this month, sorted by format, so you never stare at a blank caption again.</p></div>
+        <div class="nx-card reveal d1"><span class="nx-tag soon">Notion</span><h4>AI Content Calendar</h4><p>A plug-and-play calendar to plan a month of content, with AI prompts built into every slot.</p></div>
+        <div class="nx-card reveal d2"><span class="nx-tag soon">Checklist</span><h4>Brand Deal Contract Checklist</h4><p>The clauses to look for before you sign: usage rights, exclusivity, payment terms and revisions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKING FOR MORE -->
+  <section class="nx-sec tight" data-screen-label="Resources / Next steps">
+    <div class="wrap">
+      <div class="nx-g3">
+        <a class="nx-card reveal" href="Brands.html"><span class="nx-kicker">Brands</span><h4>Want it done for you?</h4><p>AI content systems, SEO and $500 websites.</p><span class="nx-link">For brands <span class="arr">→</span></span></a>
+        <a class="nx-card reveal d1" href="Creators.html"><span class="nx-kicker rose">Creators</span><h4>Ready for the full toolkit?</h4><p>Pitch templates, trackers and the starter kit.</p><span class="nx-link">For creators <span class="arr">→</span></span></a>
+        <a class="nx-card reveal d2" href="/government/"><span class="nx-kicker lav">Agencies</span><h4>Serving the public?</h4><p>Training, video and websites for Maryland agencies.</p><span class="nx-link">Procurement <span class="arr">→</span></span></a>
       </div>
     </div>
   </section>
@@ -347,6 +333,7 @@
           <div class="footer-col">
             <h5>Explore</h5>
             <a href="Brands.html">For Brands</a>
+            <a href="portfolio.html">Portfolio</a>
             <a href="Creators.html">For Creators</a>
             <a href="About.html">About</a>
             <a href="Resources.html">Resources</a>
@@ -364,7 +351,7 @@
       <div class="footer-bottom">
         <span class="copy">© 2026 Prinfluence. All rights reserved.</span>
         <div class="footer-social">
-          <a href="#">Privacy</a>
+          <a href="privacy-policy.html">Privacy</a>
           <a href="Brands.html#book">Book a Call</a>
         </div>
       </div>

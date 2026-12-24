@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="prinfluence.css" />
+<link rel="stylesheet" href="prinfluence-v2.css" />
 <style>
   /* ============ HOMEPAGE — dark, dramatic ============ */
   .theme-dark {
@@ -268,7 +269,7 @@
   gtag("config", "G-HHHE3BLPL3");
 </script>
 </head>
-<body class="theme-dark">
+<body class="theme-dark nx">
 
   <!-- NAV -->
   <nav class="nav">
@@ -302,40 +303,92 @@
   </div>
 
   <!-- HERO -->
-  <header class="home-hero" data-screen-label="Home / Hero">
+  <header class="nx-hero" data-screen-label="Home / Hero">
     <div class="aurora"></div>
     <div class="wrap">
-      <span class="eyebrow center reveal">One system · Two paths</span>
-      <h1 class="reveal d1">AI-powered marketing built to make you
-        <span class="line2"><span class="rotator" data-rotator data-words="scale.|stand out.|sell more.|land deals.|go viral.|grow."></span></span>
-      </h1>
-      <p class="sub reveal d2">For brands that want to scale — and creators who want to land more. Pick your path.</p>
-      <div class="scroll-cue reveal d3"><span class="down">↓</span> Choose your side</div>
+      <div class="nx-hero-grid">
+        <div>
+          <span class="eyebrow reveal">AI marketing · Websites · Creator tools</span>
+          <h1 class="reveal d1">AI-powered marketing built to make you
+            <span class="line2"><span class="rotator" data-rotator data-words="scale.|stand out.|sell more.|land deals.|go viral.|grow."></span></span>
+          </h1>
+          <p class="sub reveal d2">Prinfluence builds AI content systems and websites for brands, tools for creators who want paid brand deals, and training and video for Maryland public agencies.</p>
+          <div class="nx-ctas reveal d3">
+            <a class="btn btn-gold btn-lg" href="Brands.html">I'm a brand <span class="arr">→</span></a>
+            <a class="btn btn-holo btn-lg" href="Creators.html">I'm a creator <span class="arr">→</span></a>
+          </div>
+          <div class="nx-ctas reveal d3" style="margin-top:16px;">
+            <a class="nx-textlink" href="/government/">Public agency or small business? See Procurement →</a>
+          </div>
+          <div class="nx-trust reveal d4">
+            <span>Maryland small business</span>
+            <span>Websites live in 12 hours</span>
+            <span>4 live creator tools</span>
+          </div>
+        </div>
+        <div class="nx-visual reveal d2">
+          <div class="nx-photo"><img src="images/post-magnify.webp" alt="Prin looking through a magnifying glass" /></div>
+          <div class="nx-float f1">
+            <div class="k">Content engine</div>
+            <div class="v">10+ <small>posts / day</small></div>
+            <div class="nx-bars"><i style="height:40%"></i><i style="height:62%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:66%"></i><i style="height:90%"></i><i style="height:100%"></i></div>
+          </div>
+          <div class="nx-float f2">
+            <div class="k">Website build</div>
+            <div class="v">$500 <small>flat</small></div>
+            <div class="d">Live within 12 hours. No monthly fees.</div>
+          </div>
+          <div class="nx-float f3">
+            <div class="k">For creators</div>
+            <div class="nx-dotline"><b></b> Free class: your first paid brand deal</div>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
-  <!-- THE FORK -->
-  <section class="fork-wrap" data-screen-label="Home / The Fork">
-    <div class="fork reveal">
-      <!-- BRANDS FIRST -->
-      <a class="fork-half fork-brand" href="Brands.html">
-        <span class="fork-tag"><span class="dot"></span> For brands</span>
-        <div class="fork-body">
-          <h2 class="fork-h">Scale your <span class="it">marketing.</span></h2>
-          <p class="fork-p">AI-powered UGC, content systems, websites and strategy for travel, lifestyle and tech brands ready to grow — without growing headcount.</p>
-          <span class="fork-cta">I'm a brand <span class="arr">→</span></span>
+  <!-- THREE WAYS IN -->
+  <section class="nx-sec tight" data-screen-label="Home / Three ways in">
+    <div class="wrap">
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">Three ways in</span>
+          <h2 class="nx-h2">Pick the path that <em>fits you.</em></h2>
         </div>
-      </a>
-      <!-- CREATORS SECOND -->
-      <a class="fork-half fork-creator" href="Creators.html">
-        <span class="fork-tag"><span class="dot"></span> For creators</span>
-        <div class="fork-body">
-          <h2 class="fork-h">Land more <span class="grad">brand deals.</span></h2>
-          <p class="fork-p">Tools, trackers and AI-powered resources to help you pitch better, charge more, and book more UGC work.</p>
-          <span class="fork-cta">I'm a creator <span class="arr">→</span></span>
-        </div>
-      </a>
-      <div class="fork-or">or</div>
+        <p class="nx-lead" style="max-width:26em;margin-top:0;">One studio, three kinds of clients. Each path has its own page, pricing and next step.</p>
+      </div>
+      <div class="nx-g3">
+        <a class="nx-card glow-gold nx-path reveal" href="Brands.html">
+          <span class="who" style="color:var(--gold)">For brands</span>
+          <h3>Scale your marketing without growing headcount.</h3>
+          <ul class="nx-list">
+            <li>AI content systems, 10+ posts a day</li>
+            <li>Websites built and live in 12 hours</li>
+            <li>SEO strategy and AI brand audits</li>
+          </ul>
+          <span class="nx-link">See brand services <span class="arr">→</span></span>
+        </a>
+        <a class="nx-card glow-rose nx-path reveal d1" href="Creators.html">
+          <span class="who" style="color:var(--creator-pink)">For creators</span>
+          <h3>Pitch better, charge more, land paid deals.</h3>
+          <ul class="nx-list rose">
+            <li>Free class on your first paid brand deal</li>
+            <li>Deal Worthy starter kit and pitch templates</li>
+            <li>Outreach tracker with an AI pitch analyzer</li>
+          </ul>
+          <span class="nx-link">See creator tools <span class="arr">→</span></span>
+        </a>
+        <a class="nx-card glow-lav nx-path reveal d2" href="/government/">
+          <span class="who" style="color:var(--creator-cyan)">Agencies &amp; small businesses</span>
+          <h3>Training, websites and video that reach people.</h3>
+          <ul class="nx-list">
+            <li>Staff and customer service training</li>
+            <li>Short outreach and recruitment videos</li>
+            <li>Websites for agencies and local businesses</li>
+          </ul>
+          <span class="nx-link">See Procurement <span class="arr">→</span></span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -343,156 +396,169 @@
   <section class="marquee-sec" aria-hidden="true">
     <div class="marquee">
       <div class="marquee-track">
-        <span class="m-item">AI Content Systems</span><span class="m-item gold">UGC at Scale</span><span class="m-item">Pitch Tools</span><span class="m-item gold">Brand Strategy</span><span class="m-item">SEO + AI</span><span class="m-item gold">Creator Products</span><span class="m-item">Website Design</span>
+        <span class="m-item">AI Content Systems</span><span class="m-item gold">UGC at Scale</span><span class="m-item">Pitch Tools</span><span class="m-item gold">Brand Strategy</span><span class="m-item">SEO + AI</span><span class="m-item gold">Creator Products</span><span class="m-item">Website Design</span><span class="m-item gold">Staff Training</span>
       </div>
       <div class="marquee-track" aria-hidden="true">
-        <span class="m-item">AI Content Systems</span><span class="m-item gold">UGC at Scale</span><span class="m-item">Pitch Tools</span><span class="m-item gold">Brand Strategy</span><span class="m-item">SEO + AI</span><span class="m-item gold">Creator Products</span><span class="m-item">Website Design</span>
+        <span class="m-item">AI Content Systems</span><span class="m-item gold">UGC at Scale</span><span class="m-item">Pitch Tools</span><span class="m-item gold">Brand Strategy</span><span class="m-item">SEO + AI</span><span class="m-item gold">Creator Products</span><span class="m-item">Website Design</span><span class="m-item gold">Staff Training</span>
       </div>
     </div>
   </section>
 
-  <!-- CAPABILITIES -->
-  <section class="sec" data-screen-label="Home / What we do">
+  <!-- WHAT WE BUILD (bento) -->
+  <section class="nx-sec" data-screen-label="Home / What we build">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">One system, two outcomes</span>
-        <h2 class="sec-title">The same AI engine — pointed at <em>your</em> goal.</h2>
-        <p class="sec-desc">Whether you're a brand scaling output or a creator chasing deals, it runs on the same modern AI workflows. Here's what that looks like.</p>
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">What Prinfluence builds</span>
+          <h2 class="nx-h2">Not just "we use AI." <span class="gold">We build the system</span> that runs on it.</h2>
+        </div>
       </div>
-      <div class="cap-grid">
-        <div class="cap-card reveal">
-          <div class="cap-num">01</div>
-          <h3>Content engines</h3>
-          <p>AI agent systems that produce 10+ on-brand posts a day — consistent volume, consistent quality, across every channel.</p>
-          <div class="tag">For brands</div>
+      <div class="nx-bento">
+        <div class="nx-card s7 r2 glow-rose reveal">
+          <span class="nx-tag gold">Most popular for brands</span>
+          <h3>AI content engine</h3>
+          <p>AI agents draft, format and schedule on-brand content every day. You approve, it ships. Consistent volume without a bigger team.</p>
+          <div class="nx-queue">
+            <div class="nx-q"><span class="ic">▶</span><span class="t">Product demo reel<small>TikTok · Instagram Reels</small></span><span class="st ok">Approved</span></div>
+            <div class="nx-q"><span class="ic g">✦</span><span class="t">"3 ways to style it" carousel<small>Instagram · Pinterest</small></span><span class="st sch">Scheduled</span></div>
+            <div class="nx-q"><span class="ic b">✎</span><span class="t">SEO blog post from the reel<small>Website · LinkedIn</small></span><span class="st dr">Drafting</span></div>
+            <div class="nx-q"><span class="ic">▶</span><span class="t">Customer review clip<small>YouTube Shorts</small></span><span class="st sch">Scheduled</span></div>
+          </div>
+          <p class="nx-caption">Example of a daily content queue.</p>
+          <a class="nx-link" href="Brands.html">From $2k / month <span class="arr">→</span></a>
         </div>
-        <div class="cap-card reveal d1">
-          <div class="cap-num">02</div>
-          <h3>Deal-winning tools</h3>
-          <p>Trackers, pitch frameworks and AI analyzers that help creators reach out smarter and land more paid brand work.</p>
-          <div class="tag">For creators</div>
+        <a class="nx-card s5 glow-gold reveal d1" href="Brands.html">
+          <span class="nx-kicker">Websites</span>
+          <h3>A new website, live in 12 hours.</h3>
+          <div class="nx-price">$500 <small>flat · one-time</small></div>
+          <p>Custom design, mobile-friendly, and yours to keep. No monthly fees.</p>
+          <span class="nx-link">Get a website <span class="arr">→</span></span>
+        </a>
+        <div class="nx-card s5 reveal d2">
+          <span class="nx-kicker rose">Creator toolkit</span>
+          <h3>Four tools to land paid work.</h3>
+          <div class="nx-mini">
+            <a href="dealworthy-landing.html">Deal Worthy starter kit <b>$125</b></a>
+            <a href="outreach-tracker-landing.html">Outreach Tracker + AI <b>$39</b></a>
+            <a href="pitch-paid-landing.html">[Pitch] $Paid, Period <b>$29</b></a>
+            <a href="content-vault-landing.html">Refresh Content Vault <b>$27/mo</b></a>
+          </div>
         </div>
-        <div class="cap-card reveal d2">
-          <div class="cap-num">03</div>
-          <h3>Strategy &amp; SEO</h3>
-          <p>AI-assisted positioning, keyword clusters and programmatic pages that compound — so growth keeps building over time.</p>
-          <div class="tag">For both</div>
-        </div>
+        <a class="nx-card s4 reveal" href="Brands.html">
+          <span class="nx-kicker">Brand audit</span>
+          <h4>See exactly what's holding you back.</h4>
+          <p>Content, SEO and positioning teardown with a full recommendations report in 5 to 7 business days.</p>
+          <span class="nx-link">$500 to $1,500 <span class="arr">→</span></span>
+        </a>
+        <a class="nx-card s4 reveal d1" href="Brands.html">
+          <span class="nx-kicker">SEO + AI strategy</span>
+          <h4>Search growth that compounds.</h4>
+          <p>Keyword clusters, programmatic pages and monthly reporting. Often bundled with content scaling.</p>
+          <span class="nx-link">From $1.5k / month <span class="arr">→</span></span>
+        </a>
+        <a class="nx-card s4 reveal d2" href="/government/">
+          <span class="nx-kicker lav">Public sector</span>
+          <h4>Training and video for agencies.</h4>
+          <p>Practical staff training, short outreach videos and websites for Maryland public agencies.</p>
+          <span class="nx-link">Packages under $5,000 <span class="arr">→</span></span>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- STATS -->
-  <section class="sec sec-tight" data-screen-label="Home / Stats">
+  <section class="nx-sec tight" style="padding-top:0;" data-screen-label="Home / Stats">
     <div class="wrap">
-      <div class="stats-grid reveal">
-        <div class="stat">
-          <div class="num"><span data-count="10" data-suffix="+">0</span>/day</div>
-          <div class="lbl">On-brand posts an AI content system ships for a single brand.</div>
-        </div>
-        <div class="stat gold">
-          <div class="num" data-count="4" data-suffix="">0</div>
-          <div class="lbl">Live creator products — built to land more brand deals.</div>
-        </div>
-        <div class="stat">
-          <div class="num">Weekly</div>
-          <div class="lbl">New AI marketing tactics on YouTube, for creators &amp; brands alike.</div>
-        </div>
+      <div class="nx-stats reveal">
+        <div class="nx-stat"><div class="n"><span data-count="10" data-suffix="+">0</span><span class="u">/day</span></div><div class="l">On-brand posts an AI content system ships for a single brand.</div></div>
+        <div class="nx-stat"><div class="n"><span data-count="12" data-suffix="">0</span><span class="u">hrs</span></div><div class="l">From payment to a live website for small businesses.</div></div>
+        <div class="nx-stat"><div class="n"><span data-count="4" data-suffix="">0</span></div><div class="l">Live creator products built to land more brand deals.</div></div>
+        <div class="nx-stat"><div class="n">$0</div><div class="l">Monthly fees on any website Prinfluence builds.</div></div>
       </div>
     </div>
   </section>
 
-  <!-- AI ENGINE BAND -->
-  <section class="sec" data-screen-label="Home / AI Engine">
+  <!-- HOW IT WORKS -->
+  <section class="nx-sec alt" data-screen-label="Home / How it works">
     <div class="wrap">
-      <div class="ai-band reveal">
-        <div class="aurora" style="opacity:.4"></div>
-        <div class="ai-head">
-          <span class="ai-pill"><span class="spark">✦</span> Powered by AI, end to end</span>
-          <h2 class="ai-title">Not just "we use AI." <em>We build the system</em> that runs on it.</h2>
-          <p class="ai-sub">Most marketing is still done by hand. Prinfluence designs the AI workflows underneath — so output scales, quality holds, and you stay focused on the work only you can do.</p>
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">How working together goes</span>
+          <h2 class="nx-h2">Simple steps. <em>No guesswork.</em></h2>
         </div>
-        <div class="ai-cards">
-          <div class="ai-card">
-            <div class="ic">⚙︎</div>
-            <h4>Agentic content</h4>
-            <p>AI agents draft, format and schedule on-brand content daily — you approve, it ships.</p>
-          </div>
-          <div class="ai-card">
-            <div class="ic">✦</div>
-            <h4>Smart analysis</h4>
-            <p>AI scores pitches, audits brands and finds the gaps a human eye misses in seconds.</p>
-          </div>
-          <div class="ai-card">
-            <div class="ic">↗</div>
-            <h4>Compounding SEO</h4>
-            <p>Programmatic, AI-assisted pages and clusters that keep pulling in traffic over time.</p>
-          </div>
-        </div>
+        <a class="btn btn-ghost reveal d1" href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank" style="border-color:rgba(255,255,255,0.2);color:#fff;">Book a free call <span class="arr">→</span></a>
+      </div>
+      <div class="nx-steps">
+        <div class="nx-step reveal"><h4>Book a free call</h4><p>Tell me about your goals. I'll tell you honestly whether AI can move the needle for you.</p><span class="when">15 to 30 minutes</span></div>
+        <div class="nx-step reveal d1"><h4>Get a clear plan</h4><p>A custom plan with the exact system, channels and cadence that fit your brand or agency.</p><span class="when">Scoped to your goals</span></div>
+        <div class="nx-step reveal d2"><h4>We build it</h4><p>Your content engine, website or training goes live. You approve the work before anything ships.</p><span class="when">Websites in 12 hours</span></div>
+        <div class="nx-step reveal d3"><h4>You grow</h4><p>We review results together and adjust, so the system keeps getting better over time.</p><span class="when">Monthly reviews</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT STRIP -->
-  <section class="sec about-strip" data-screen-label="Home / About">
+  <!-- FOUNDER -->
+  <section class="nx-sec" data-screen-label="Home / Founder">
     <div class="wrap">
-      <div class="ab-grid">
-        <div class="ab-photo reveal">
-          <img src="assets/prin-home.jpg" alt="Prin, founder of Prinfluence" />
-          <div class="ab-ribbon">Maryland, USA</div>
-        </div>
-        <div class="ab-body">
-          <span class="eyebrow reveal">The face behind the brand</span>
-          <p class="ab-lead reveal d1" style="margin-top:20px;">I'm Prin — founder of Prinfluence. I build <em>AI-powered marketing systems</em> for brands, and teach creators how to use the same tools to grow.</p>
-          <p class="ab-p reveal d2">Agency work for brands. Digital products for creators. And a YouTube channel showing both how to actually use AI — not just talk about it.</p>
-          <div class="ab-cta reveal d3">
+      <div class="nx-founder">
+        <div class="ph reveal"><img src="assets/prin-home.jpg" alt="Prin, founder of Prinfluence" loading="lazy" /><span class="rib">Towson, Maryland</span></div>
+        <div>
+          <span class="nx-kicker reveal">The face behind the brand</span>
+          <p class="nx-quote reveal d1">I'm Prin. I build <em>AI-powered marketing systems</em> for brands, teach creators to use the same tools, and help public agencies get their message across.</p>
+          <p class="nx-lead reveal d2">Before Prinfluence, I spent years in enterprise B2B sales. That's why everything here is built to do one thing: turn attention into booked business.</p>
+          <div class="nx-creds reveal d2">
+            <div class="nx-cred"><b>75</b><span>Enterprise accounts worked in B2B sales</span></div>
+            <div class="nx-cred"><b>Top 10%</b><span>Quota performer in outside sales</span></div>
+            <div class="nx-cred"><b>10</b><span>Person team led and coached</span></div>
+            <div class="nx-cred"><b>MD</b><span>Registered Maryland state vendor</span></div>
+          </div>
+          <div class="nx-ctas reveal d3">
             <a class="btn btn-rose-glass" href="About.html">My story <span class="arr">→</span></a>
-            <span class="btn btn-yt" aria-disabled="true" style="cursor:default;pointer-events:none;opacity:.85;">Coming soon to YouTube</span>
+            <a class="nx-textlink" href="portfolio.html">See my portfolio →</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- YOUTUBE STRIP -->
-  <section class="sec sec-tight" style="background:var(--paper-2);" data-screen-label="Home / YouTube">
+  <!-- WATCH + NEWSLETTER -->
+  <section class="nx-sec alt" data-screen-label="Home / Watch and subscribe">
     <div class="wrap">
-      <div class="yt-head">
-        <div class="sec-head reveal">
-          <span class="eyebrow">Watch &amp; learn</span>
-          <h2 class="sec-title">AI, content &amp; growth — <em>every week</em></h2>
-          <p class="sec-desc">One channel, every angle. Each video breaks down a real AI workflow you can use whether you're scaling a brand or building your creator business.</p>
+      <div class="nx-head reveal">
+        <div>
+          <span class="nx-kicker">Watch &amp; learn</span>
+          <h2 class="nx-h2">Real AI workflows, <em>every week.</em></h2>
         </div>
-        <a class="btn btn-ghost reveal d1" href="Resources.html">All videos <span class="arr">→</span></a>
+        <a class="btn btn-ghost reveal d1" href="Resources.html" style="border-color:rgba(255,255,255,0.2);color:#fff;">All resources <span class="arr">→</span></a>
       </div>
-      <div class="yt-grid">
-        <a class="yt-card reveal" href="Resources.html">
-          <div class="yt-thumb">
-            <image-slot id="home-yt-1" shape="rect" placeholder="YouTube thumbnail 1"></image-slot>
-            <span class="yt-sash"><span>Coming soon</span></span>
-            <span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span>
+      <div class="nx-split">
+        <div class="reveal">
+          <a class="nx-video" href="https://www.youtube.com/watch?v=Z4qtU-tigJA" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/Z4qtU-tigJA/hqdefault.jpg" alt="How I Landed My First Brand Deal in Less Than 2 Days" loading="lazy" />
+            <span class="badge">New</span>
+            <span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span>
+          </a>
+          <div class="nx-vmeta">
+            <h3>How I Landed My First Brand Deal in Less Than 2 Days</h3>
+            <p>The exact steps I took to go from zero to a paid brand deal, and how you can do the same.</p>
           </div>
-          <div class="yt-title">I made a month of content in a single day with AI</div>
-          <div class="yt-meta">Latest · 14 min</div>
-        </a>
-        <a class="yt-card reveal d1" href="Resources.html">
-          <div class="yt-thumb">
-            <image-slot id="home-yt-2" shape="rect" placeholder="YouTube thumbnail 2"></image-slot>
-            <span class="yt-sash"><span>Coming soon</span></span>
-            <span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="nx-card glow-lav nx-email reveal d1">
+          <span class="nx-kicker lav">Free · every Sunday</span>
+          <h3>Get The Refresh in your inbox.</h3>
+          <p>One short email a week with a real AI workflow you can use for your brand or creator business.</p>
+          <div class="nx-gets">
+            <div class="nx-get"><span class="ic">✦</span><div><b>The 50 AI Prompts Toolkit</b><span>Free the moment you subscribe.</span></div></div>
           </div>
-          <div class="yt-title">The AI content system, explained start to finish</div>
-          <div class="yt-meta">Popular · 19 min</div>
-        </a>
-        <a class="yt-card reveal d2" href="Resources.html">
-          <div class="yt-thumb">
-            <image-slot id="home-yt-3" shape="rect" placeholder="YouTube thumbnail 3"></image-slot>
-            <span class="yt-sash"><span>Coming soon</span></span>
-            <span class="yt-play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1C1620"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-          <div class="yt-title">5 AI tools I use every single week (and why)</div>
-          <div class="yt-meta">14 min</div>
-        </a>
+          <form data-email-form>
+            <div class="email-row">
+              <input type="email" placeholder="you@email.com" required aria-label="Email address" />
+              <button type="submit" class="btn btn-holo">Subscribe</button>
+            </div>
+            <div class="email-done" data-email-done><span>✓</span> You're in. Check your inbox.</div>
+          </form>
+          <p class="micro">No spam. Unsubscribe anytime.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -502,10 +568,11 @@
     <div class="aurora"></div>
     <div class="wrap">
       <h2 class="reveal">Ready to put AI <em>to work?</em></h2>
-      <p class="c-sub reveal d1">Scaling a brand or building your creator business — there's a path here for you. Start with the one that fits.</p>
+      <p class="c-sub reveal d1">Scaling a brand, building your creator business or serving the public, there's a path here for you.</p>
       <div class="c-btns reveal d2">
         <a class="btn btn-gold btn-lg" href="Brands.html">For brands <span class="arr">→</span></a>
         <a class="btn btn-creators btn-lg" href="Creators.html">For creators</a>
+        <a class="btn btn-ghost btn-lg" href="/government/" style="border-color:rgba(255,255,255,0.25);color:#fff;">Procurement</a>
       </div>
     </div>
   </section>
@@ -522,6 +589,7 @@
           <div class="footer-col">
             <h5>Explore</h5>
             <a href="Brands.html">For Brands</a>
+            <a href="portfolio.html">Portfolio</a>
             <a href="Creators.html">For Creators</a>
             <a href="About.html">About</a>
             <a href="Resources.html">Resources</a>
@@ -539,7 +607,7 @@
       <div class="footer-bottom">
         <span class="copy">© 2026 Prinfluence. All rights reserved.</span>
         <div class="footer-social">
-          <a href="#">Privacy</a>
+          <a href="privacy-policy.html">Privacy</a>
           <a href="https://scheduler.zoom.us/aubrey-nwoye-32i5el/15-30-mins-with-prin-nwoye" target="_blank">Book a Call</a>
         </div>
       </div>
