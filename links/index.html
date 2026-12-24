@@ -29,6 +29,9 @@ html,body{background:#FAE9E2;-webkit-font-smoothing:antialiased}
 a{color:#CE4E84;text-decoration:none}
 a:hover{color:#A93567}
 @keyframes wiggle{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(6deg)}}
+@keyframes shoproll{0%,5%{transform:translate3d(0,0,0)}97%,100%{transform:translate3d(0,-92%,0)}}
+.shoproll{animation:shoproll 40s linear infinite;will-change:transform}
+@media (prefers-reduced-motion:reduce){.shoproll{animation:none}}
 @keyframes belt{to{transform:translate3d(-50%,0,0)}}
 .belt{animation:belt 40s linear infinite;will-change:transform}
 @media (prefers-reduced-motion:reduce){.belt{animation:none}}
@@ -94,7 +97,10 @@ a:hover{color:#A93567}
     <section style="display:flex;flex-direction:column;gap:12px">
       <div style="border-radius:28px;background:#fff;border:2px solid #2A1E2E;box-shadow:5px 5px 0 #2A1E2E;overflow:hidden;display:flex;flex-direction:column">
         <div style="aspect-ratio:1/1;position:relative;overflow:hidden;background:#fff;border-bottom:2px solid #2A1E2E">
-          <video data-amazon src="assets/amazon-storefront-2.mp4" poster="assets/amazon-storefront-2.jpg" muted loop playsinline preload="auto" aria-label="Video tour of Prin's Amazon storefront and idea lists" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
+          <span role="img" aria-label="Scrolling tour of Prin's Amazon storefront idea lists" style="position:absolute;inset:0;overflow:hidden;background:#fff;display:block">
+            <span style="position:absolute;left:0;right:0;top:17%;bottom:0;overflow:hidden;display:block"><img class="shoproll" src="assets/amazon-lists.jpg" alt="" draggable="false" style="position:absolute;left:0;top:0;width:102%;max-width:none;height:auto;display:block;animation-play-state:{{ shop.run }}"></span>
+            <img src="assets/amazon-header.jpg" alt="" draggable="false" style="position:absolute;left:0;top:0;width:100%;height:17.1%;display:block">
+          </span>
           <button onClick="{{ shop.toggle }}" aria-label="{{ shop.label }}" style="position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:2px solid #2A1E2E;background:rgba(255,255,255,0.92);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0">
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ shop.icon }}" fill="#2A1E2E"></path></svg>
           </button>
@@ -145,9 +151,23 @@ a:hover{color:#A93567}
       </div>
       <div style="position:relative">
         <a href="https://www.prinfluence.com/portfolio" target="_blank" rel="noopener" style="display:block;position:relative;aspect-ratio:880/430;border-radius:22px;overflow:hidden;color:#fff;background:#FFCDE0;border:2px solid #2A1E2E;box-shadow:3px 3px 0 #2A1E2E;transition:transform .15s,box-shadow .15s" style-hover="transform:translate(-1px,-1px);box-shadow:4px 4px 0 #2A1E2E;color:#fff" style-active="transform:translate(2px,2px);box-shadow:1px 1px 0 #2A1E2E">
-          <span class="belt" style="position:absolute;left:0;top:0;height:100%;display:flex;width:max-content">
-            <video data-reel src="assets/portfolio-strip.mp4" poster="assets/portfolio-strip.jpg" muted loop playsinline preload="auto" aria-label="Conveyor belt of videos from Prin's UGC portfolio" style="height:100%;width:auto;aspect-ratio:2000/430;flex:none;display:block"></video>
-            <video data-reel src="assets/portfolio-strip.mp4" poster="assets/portfolio-strip.jpg" muted loop playsinline preload="auto" aria-hidden="true" style="height:100%;width:auto;aspect-ratio:2000/430;flex:none;display:block"></video>
+          <span class="belt" role="img" aria-label="Conveyor belt of clips from Prin's UGC portfolio" style="position:absolute;left:0;top:0;height:100%;display:flex;width:max-content">
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-1.jpg"><img src="assets/reel-1.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-2.jpg"><img src="assets/reel-2.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-3.jpg"><img src="assets/reel-3.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-4.jpg"><img src="assets/reel-4.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-5.jpg"><img src="assets/reel-5.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-6.jpg"><img src="assets/reel-6.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-7.jpg"><img src="assets/reel-7.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-8.jpg"><img src="assets/reel-8.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-1.jpg"><img src="assets/reel-1.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-2.jpg"><img src="assets/reel-2.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-3.jpg"><img src="assets/reel-3.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-4.jpg"><img src="assets/reel-4.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-5.jpg"><img src="assets/reel-5.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-6.jpg"><img src="assets/reel-6.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-7.jpg"><img src="assets/reel-7.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
+            <picture style="display:block;flex:none;height:100%;aspect-ratio:250/430;padding:0 2.5px;box-sizing:border-box"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reel-8.jpg"><img src="assets/reel-8.webp" alt="" draggable="false" style="display:block;width:100%;height:100%;object-fit:cover"></picture>
           </span>
           <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,30,46,0) 40%,rgba(42,30,46,0.82) 92%)"></span>
           <span style="position:absolute;left:18px;bottom:16px;right:70px;display:flex;flex-direction:column;gap:4px">
@@ -216,14 +236,6 @@ class Component extends DCLogic {
   hiDown = (e) => { if (!this.hiMovable) return; e.preventDefault(); const b = e.currentTarget.parentElement; try { e.currentTarget.setPointerCapture(e.pointerId); } catch (x) {} this.hiDrag = { sx: e.clientX, sy: e.clientY, x: this.hiPos.x, y: this.hiPos.y, w: b.offsetWidth, h: b.offsetHeight }; };
   hiMove = (e) => { const d = this.hiDrag; if (!d) return; this.hiPos = { x: Math.round(d.x + (e.clientX - d.sx) / d.w * 100), y: Math.round(d.y + (e.clientY - d.sy) / d.h * 100) }; this.forceUpdate(); };
   hiUp = () => { if (!this.hiDrag) return; this.hiDrag = null; try { localStorage.setItem('prinHi', JSON.stringify(this.hiPos)); } catch (e) {} this.forceUpdate(); };
-  vid = (k) => document.querySelector('video[data-' + k + ']');
-  play = (k) => () => { const v = this.vid(k); if (!v) return; v.muted = true; const q = v.play(); this.setState({ ['on_' + k]: true }); if (q && q.catch) q.catch(() => this.setState({ ['on_' + k]: false })); };
-  pause = (k) => () => { const v = this.vid(k); if (v) v.pause(); this.setState({ ['on_' + k]: false }); };
-  player = (k) => { const on = this.state['on_' + k]; return { toggle: on ? this.pause(k) : this.play(k), label: on ? 'Pause video' : 'Play video', icon: on ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 4l13 8-13 8z' }; };
-  runBelt = () => { document.querySelectorAll('video[data-reel]').forEach((v) => { if (this.calm.matches) { v.pause(); return; } v.muted = true; v.defaultMuted = true; v.setAttribute('muted', ''); if (v.paused && !document.hidden) { const q = v.play(); if (q && q.catch) q.catch(() => {}); } }); };
-  onMotion = () => { (this.calm.matches ? this.pause('amazon') : this.play('amazon'))(); this.runBelt(); };;
-  componentDidMount() { this.calm = window.matchMedia('(prefers-reduced-motion: reduce)'); this.calm.addEventListener('change', this.onMotion); if (!this.calm.matches) this.onMotion(); this.beltTimer = setInterval(this.runBelt, 1000); ['touchstart', 'scroll', 'click'].forEach((n) => window.addEventListener(n, this.runBelt, { passive: true })); document.addEventListener('visibilitychange', this.runBelt); }
-  componentWillUnmount() { clearInterval(this.beltTimer); ['touchstart', 'scroll', 'click'].forEach((n) => window.removeEventListener(n, this.runBelt)); document.removeEventListener('visibilitychange', this.runBelt); if (this.calm) this.calm.removeEventListener('change', this.onMotion); }
   icons = {
     star: 'M12 3l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.7l6.2-.9z',
     pinterest: 'M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z',
@@ -272,7 +284,7 @@ class Component extends DCLogic {
       cover: { editing, pos: cv.x + '% ' + cv.y + '%', zoom: cv.z, touch: editing ? 'none' : 'auto', cursor: editing ? 'grab' : 'default',
         down: this.coverDown, move: this.coverMove, up: this.coverUp, stop: (e) => e.stopPropagation(),
         setZoom: (e) => this.saveCover({ ...cv, z: parseFloat(e.target.value) }), reset: () => this.saveCover({ x: 29.35, y: 3.75, z: 1.05 }) },
-      tour: this.player('inside'), shop: this.player('amazon'),
+      shop: { run: this.state.shopOff ? 'paused' : 'running', toggle: () => this.setState({ shopOff: !this.state.shopOff }), label: this.state.shopOff ? 'Play the storefront tour' : 'Pause the storefront tour', icon: this.state.shopOff ? 'M7 4l13 8-13 8z' : 'M6 4h4v16H6zM14 4h4v16h-4z' },
       featured: { save: Math.round((1 - 125 / 205) * 100) + '%', open: this.openItem('dealworthy') },
       products: ['dealworthy', 'tracker', 'pitch', 'funnel'].map(prod),
       sel: { ...s, showWas: showCompare && !!s.was },
